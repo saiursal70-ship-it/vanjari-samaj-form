@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>वंजारी समाज सेवा मंडळ, जालना - सभासद नोंदणी व कौटुंबिक माहिती अर्ज</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #8b2500;
+      --primary-light: #fdf4f0;
+      --border: #c8b6ad;
+      --text: #1f242b;
+      --muted: #5a626a;
+      --bg: #f3efe9;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--primary);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .lang-btn {
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background-color: var(--primary);
+      color: #fff;
+    }
+
+    .lang-btn:not(.active):hover {
+      background-color: var(--primary-light);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .field-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      width: 100%;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 6px;
+      border: 1px solid var(--primary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background-color: #6e1d00;
+    }
+
+    .btn-secondary {
+      background-color: #fff;
+      color: var(--primary);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--primary-light);
+    }
+
+    .submit-bar {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .submit-status {
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      min-height: 20px;
+    }
+
+    .submit-status.success {
+      color: #1b6e2d;
+    }
+
+    .submit-status.error {
+      color: #b00020;
+    }
+
+    .form-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background-color: var(--paper);
+      border: 2px solid var(--primary);
+      border-radius: 8px;
+      padding: 32px 36px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .form-header {
+      text-align: center;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+
+    .org-title {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.2px;
+    }
+
+    .form-subtitle {
+      margin: 6px 0 14px;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      display: inline-block;
+      background: var(--primary-light);
+      padding: 4px 18px;
+      border-radius: 20px;
+      border: 1px solid #e6c9bd;
+    }
+
+    .reg-row {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    .reg-row input {
+      width: 190px;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+      background-color: var(--primary-light);
+      padding: 6px 12px;
+      border-left: 4px solid var(--primary);
+      border-radius: 0 4px 4px 0;
+    }
+
+    .section-note {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 22px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px 18px;
+    }
+
+    .field {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .field.wrap-label label {
+      white-space: normal;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      border: none;
+      border-bottom: 1px solid #8a8f96;
+      background: transparent;
+      padding: 4px 6px;
+      width: 100%;
+      min-width: 0;
+      outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-bottom: 2px solid var(--primary);
+      background-color: #fffaf7;
+    }
+
+    textarea {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      resize: vertical;
+      min-height: 54px;
+      padding: 6px 8px;
+    }
+
+    .inline-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .radio-label,
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 400;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+      accent-color: var(--primary);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    table.family-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+
+    table.family-table th,
+    table.family-table td {
+      border: 1px solid #9e938d;
+      padding: 6px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    table.family-table th {
+      background-color: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 13.5px;
+      text-align: center;
+    }
+
+    table.family-table td.sr-col {
+      text-align: center;
+      font-weight: 600;
+      width: 48px;
+      background-color: #faf7f5;
+    }
+
+    table.family-table td input {
+      border-bottom: none;
+      padding: 3px 4px;
+      width: 100%;
+    }
+
+    table.family-table td input:focus {
+      border-bottom: none;
+      background-color: #fff8f4;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 20px;
+      margin-top: 8px;
+      padding-left: 16px;
+    }
+
+    .other-check {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .other-check input[type="text"] {
+      max-width: 340px;
+    }
+
+    .declaration-box {
+      background-color: #fcfaf8;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+
+    .declaration-text {
+      margin: 0 0 18px;
+      text-align: justify;
+    }
+
+    .sig-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px 28px;
+    }
+
+    .office-box {
+      border: 1.5px dashed var(--primary);
+      border-radius: 6px;
+      padding: 16px 18px;
+      background-color: #fffcfb;
+      margin-top: 24px;
+    }
+
+    .office-title {
+      margin: 0 0 12px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--primary);
+      text-align: center;
+      text-decoration: underline;
+    }
+
+    .form-footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 2px solid var(--primary);
+      text-align: center;
+    }
+
+    .footer-org {
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--primary);
+      margin: 0 0 4px;
+    }
+
+    .footer-motto {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    @media (max-width: 680px) {
+      .form-container {
+        padding: 20px 16px;
+      }
+      .grid-2,
+      .grid-3,
+      .checklist-grid,
+      .sig-grid {
+        grid-template-columns: 1fr;
+      }
+      .reg-row {
+        justify-content: flex-start;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        font-size: 12.5px;
+      }
+      .toolbar,
+      .submit-bar {
+        display: none;
+      }
+      .form-container {
+        box-shadow: none;
+        border: 1.5px solid #000;
+        padding: 16px 20px;
+        max-width: 100%;
+      }
+      .section {
+        margin-bottom: 14px;
+        break-inside: avoid;
+      }
+      .office-box {
+        break-inside: avoid;
+      }
+      .org-title,
+      .section-title,
+      .office-title,
+      .footer-org {
+        color: #000;
+      }
+      .section-title {
+        border-left-color: #000;
+        background-color: #f0f0f0;
+      }
+      .form-header,
+      .form-footer {
+        border-color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="lang-switcher" role="group" aria-label="Language Switcher">
+      <button type="button" class="lang-btn active" id="btnLangMr" onclick="setLanguage('mr')">मराठी</button>
+      <button type="button" class="lang-btn" id="btnLangEn" onclick="setLanguage('en')">English</button>
+    </div>
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-secondary" data-i18n="btnReset" onclick="resetForm()">अर्ज रिकामा करा (Reset)</button>
+      <button type="button" class="btn btn-primary" data-i18n="btnPrint" onclick="window.print()">प्रिंट करा / PDF सेव्ह करा</button>
+    </div>
+  </div>
+
+  <form id="membershipForm" class="form-container">
+    <header class="form-header">
+      <h1 class="org-title" data-i18n="orgTitle">वंजारी समाज सेवा मंडळ, जालना</h1>
+      <div class="form-subtitle" data-i18n="formSubtitle">सभासद नोंदणी व कौटुंबिक माहिती अर्ज</div>
+      <div class="reg-row">
+        <label for="regNo" data-i18n="regNoLabel">सभासद नोंदणी क्रमांक :</label>
+        <input type="text" id="regNo" name="regNo" />
+      </div>
+    </header>
+
+    <!-- १. अर्जदाराची वैयक्तिक माहिती -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec1Title">१. अर्जदाराची वैयक्तिक माहिती</h2>
+      <div class="grid-2">
+        <div class="field full">
+          <label for="fullName" data-i18n="lblFullName">1. संपूर्ण नाव :</label>
+          <input type="text" id="fullName" name="fullName" required />
+        </div>
+
+        <div class="field full">
+          <label for="fatherHusbandName" data-i18n="lblFatherHusband">2. वडिलांचे / पतीचे नाव :</label>
+          <input type="text" id="fatherHusbandName" name="fatherHusbandName" />
+        </div>
+
+        <div class="field">
+          <label for="dob" data-i18n="lblDob">3. जन्मतारीख :</label>
+          <input type="text" id="dob" name="dob" data-i18n-placeholder="phDate" placeholder="दि. / म. / वर्ष" />
+        </div>
+
+        <div class="field">
+          <label for="age" data-i18n="lblAge">4. वय :</label>
+          <input type="number" id="age" name="age" min="0" max="120" />
+        </div>
+
+        <div class="field">
+          <label data-i18n="lblGender">5. लिंग :</label>
+          <div class="inline-group">
+            <label class="radio-label"><input type="radio" name="gender" value="पुरुष" /> <span data-i18n="genderMale">पुरुष</span></label>
+            <label class="radio-label"><input type="radio" name="gender" value="महिला" /> <span data-i18n="genderFemale">महिला</span></label>
+            <label class="radio-label"><input type="radio" name="gender" value="इतर" /> <span data-i18n="genderOther">इतर</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bloodGroup" data-i18n="lblBloodGroup">6. रक्तगट :</label>
+          <select id="bloodGroup" name="bloodGroup">
+            <option value="" data-i18n="optSelect">-- निवडा --</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="mobile" data-i18n="lblMobile">7. मोबाईल क्रमांक :</label>
+          <input type="tel" id="mobile" name="mobile" />
+        </div>
+
+        <div class="field">
+          <label for="whatsapp" data-i18n="lblWhatsapp">8. व्हॉट्सॲप क्रमांक :</label>
+          <input type="tel" id="whatsapp" name="whatsapp" />
+        </div>
+
+        <div class="field full">
+          <label for="email" data-i18n="lblEmail">9. ई-मेल (असल्यास) :</label>
+          <input type="email" id="email" name="email" />
+        </div>
+
+        <div class="field full">
+          <label for="address" data-i18n="lblAddress">10. सध्याचा संपूर्ण पत्ता :</label>
+          <input type="text" id="address" name="address" />
+        </div>
+
+        <div class="field">
+          <label for="taluka" data-i18n="lblTaluka">11. तालुका :</label>
+          <div class="field-stack">
+            <select id="taluka" name="taluka" onchange="onTalukaChange()">
+              <option value="">-- तालुका निवडा --</option>
+            </select>
+            <input type="text" id="talukaOther" name="talukaOther" class="hidden" data-i18n-placeholder="phTalukaOther" placeholder="इतर तालुका लिहा" />
+          </div>
+          <label for="district" data-i18n="lblDistrict">जिल्हा :</label>
+          <input type="text" id="district" name="district" value="जालना" />
+        </div>
+
+        <div class="field">
+          <label for="nativeVillage" data-i18n="lblVillage">12. मूळ गाव :</label>
+          <div class="field-stack">
+            <select id="nativeVillage" name="nativeVillage" onchange="onVillageChange()">
+              <option value="">-- गाव निवडा --</option>
+            </select>
+            <input type="text" id="nativeVillageOther" name="nativeVillageOther" class="hidden" data-i18n-placeholder="phVillageOther" placeholder="इतर गाव लिहा" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="education" data-i18n="lblEducation">13. शैक्षणिक पात्रता :</label>
+          <input type="text" id="education" name="education" />
+        </div>
+
+        <div class="field">
+          <label for="occupation" data-i18n="lblOccupation">14. व्यवसाय / नोकरी :</label>
+          <input type="text" id="occupation" name="occupation" />
+        </div>
+
+        <div class="field full">
+          <label for="workplace" data-i18n="lblWorkplace">15. व्यवसायाचे ठिकाण :</label>
+          <input type="text" id="workplace" name="workplace" />
+        </div>
+      </div>
+    </section>
+
+    <!-- २. कौटुंबिक माहिती -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec2Title">२. कौटुंबिक माहिती</h2>
+      <p class="section-note" data-i18n="sec2Note">कुटुंबातील सर्व सदस्यांची माहिती खालीलप्रमाणे भरावी.</p>
+      <table class="family-table">
+        <thead>
+          <tr>
+            <th data-i18n="thSrNo">अ.क्र.</th>
+            <th data-i18n="thFamName">सदस्याचे संपूर्ण नाव</th>
+            <th data-i18n="thRelation">नाते</th>
+            <th style="width: 72px;" data-i18n="thAge">वय</th>
+            <th data-i18n="thEducation">शिक्षण</th>
+            <th data-i18n="thOccupation">व्यवसाय</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="sr-col" data-sr="1">१</td>
+            <td><input type="text" name="fam_name_1" /></td>
+            <td><input type="text" name="fam_rel_1" /></td>
+            <td><input type="number" name="fam_age_1" min="0" /></td>
+            <td><input type="text" name="fam_edu_1" /></td>
+            <td><input type="text" name="fam_occ_1" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="2">२</td>
+            <td><input type="text" name="fam_name_2" /></td>
+            <td><input type="text" name="fam_rel_2" /></td>
+            <td><input type="number" name="fam_age_2" min="0" /></td>
+            <td><input type="text" name="fam_edu_2" /></td>
+            <td><input type="text" name="fam_occ_2" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="3">३</td>
+            <td><input type="text" name="fam_name_3" /></td>
+            <td><input type="text" name="fam_rel_3" /></td>
+            <td><input type="number" name="fam_age_3" min="0" /></td>
+            <td><input type="text" name="fam_edu_3" /></td>
+            <td><input type="text" name="fam_occ_3" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="4">४</td>
+            <td><input type="text" name="fam_name_4" /></td>
+            <td><input type="text" name="fam_rel_4" /></td>
+            <td><input type="number" name="fam_age_4" min="0" /></td>
+            <td><input type="text" name="fam_edu_4" /></td>
+            <td><input type="text" name="fam_occ_4" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="5">५</td>
+            <td><input type="text" name="fam_name_5" /></td>
+            <td><input type="text" name="fam_rel_5" /></td>
+            <td><input type="number" name="fam_age_5" min="0" /></td>
+            <td><input type="text" name="fam_edu_5" /></td>
+            <td><input type="text" name="fam_occ_5" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="6">६</td>
+            <td><input type="text" name="fam_name_6" /></td>
+            <td><input type="text" name="fam_rel_6" /></td>
+            <td><input type="number" name="fam_age_6" min="0" /></td>
+            <td><input type="text" name="fam_edu_6" /></td>
+            <td><input type="text" name="fam_occ_6" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="7">७</td>
+            <td><input type="text" name="fam_name_7" /></td>
+            <td><input type="text" name="fam_rel_7" /></td>
+            <td><input type="number" name="fam_age_7" min="0" /></td>
+            <td><input type="text" name="fam_edu_7" /></td>
+            <td><input type="text" name="fam_occ_7" /></td>
+          </tr>
+          <tr>
+            <td class="sr-col" data-sr="8">८</td>
+            <td><input type="text" name="fam_name_8" /></td>
+            <td><input type="text" name="fam_rel_8" /></td>
+            <td><input type="number" name="fam_age_8" min="0" /></td>
+            <td><input type="text" name="fam_edu_8" /></td>
+            <td><input type="text" name="fam_occ_8" /></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ३. कुटुंबासंबंधी अतिरिक्त माहिती -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec3Title">३. कुटुंबासंबंधी अतिरिक्त माहिती</h2>
+      <div class="grid-2">
+        <div class="field wrap-label">
+          <label for="totalMembers" data-i18n="lblTotalMembers">1. कुटुंबातील एकूण सदस्य संख्या :</label>
+          <input type="number" id="totalMembers" name="totalMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="workingMembers" data-i18n="lblWorkingMembers">2. कुटुंबातील नोकरी करणारे सदस्य :</label>
+          <input type="number" id="workingMembers" name="workingMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="govtMembers" data-i18n="lblGovtMembers">3. शासकीय सेवेत असलेले सदस्य :</label>
+          <input type="number" id="govtMembers" name="govtMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="higherEduMembers" data-i18n="lblHigherEduMembers">4. उच्च शिक्षण घेत असलेले सदस्य :</label>
+          <input type="number" id="higherEduMembers" name="higherEduMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="officerMembers" data-i18n="lblOfficerMembers">5. शासकीय / खासगी क्षेत्रातील अधिकारी :</label>
+          <input type="number" id="officerMembers" name="officerMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="businessMembers" data-i18n="lblBusinessMembers">6. उद्योजक / व्यावसायिक :</label>
+          <input type="number" id="businessMembers" name="businessMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="farmingMembers" data-i18n="lblFarmingMembers">7. शेती करणारे सदस्य :</label>
+          <input type="number" id="farmingMembers" name="farmingMembers" min="0" style="max-width: 90px;" />
+        </div>
+
+        <div class="field wrap-label">
+          <label for="profMembers" data-i18n="lblProfMembers">8. डॉक्टर / इंजिनिअर / वकील / शिक्षक इत्यादी व्यावसायिक :</label>
+          <input type="number" id="profMembers" name="profMembers" min="0" style="max-width: 90px;" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ४. सामाजिक व संस्थात्मक माहिती -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec4Title">४. सामाजिक व संस्थात्मक माहिती</h2>
+      <div class="grid-2">
+        <div class="field full">
+          <label data-i18n="lblWorkedBefore">1. यापूर्वी कोणत्याही सामाजिक संस्थेत कार्य केले आहे का?</label>
+          <div class="inline-group">
+            <label class="radio-label"><input type="radio" name="workedBefore" value="होय" /> <span data-i18n="optYes">होय</span></label>
+            <label class="radio-label"><input type="radio" name="workedBefore" value="नाही" /> <span data-i18n="optNo">नाही</span></label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="prevOrgName" data-i18n="lblPrevOrg">2. असल्यास संस्थेचे नाव :</label>
+          <input type="text" id="prevOrgName" name="prevOrgName" />
+        </div>
+
+        <div class="full">
+          <div style="font-weight: 500;" data-i18n="lblContribute">3. समाजासाठी कोणत्या क्षेत्रात योगदान देऊ इच्छिता?</div>
+          <div class="checklist-grid">
+            <label class="check-label"><input type="checkbox" name="contribution" value="शिक्षण व विद्यार्थी मार्गदर्शन" /> <span data-i18n="chkEdu">शिक्षण व विद्यार्थी मार्गदर्शन</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="आरोग्य व वैद्यकीय मदत" /> <span data-i18n="chkHealth">आरोग्य व वैद्यकीय मदत</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="रोजगार व व्यवसाय मार्गदर्शन" /> <span data-i18n="chkEmp">रोजगार व व्यवसाय मार्गदर्शन</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="महिला सक्षमीकरण" /> <span data-i18n="chkWomen">महिला सक्षमीकरण</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="युवक संघटन" /> <span data-i18n="chkYouth">युवक संघटन</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="गरजू व गरीब कुटुंबांना मदत" /> <span data-i18n="chkNeedy">गरजू व गरीब कुटुंबांना मदत</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="विवाह व कौटुंबिक मार्गदर्शन" /> <span data-i18n="chkMarriage">विवाह व कौटुंबिक मार्गदर्शन</span></label>
+            <div class="other-check">
+              <label class="check-label"><input type="checkbox" name="contribution" value="इतर" /> <span data-i18n="chkOther">इतर :</span></label>
+              <input type="text" name="contributionOther" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ५. आपत्कालीन संपर्क -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec5Title">५. आपत्कालीन संपर्क</h2>
+      <div class="grid-3">
+        <div class="field">
+          <label for="emgName" data-i18n="lblEmgName">संपर्क व्यक्तीचे नाव :</label>
+          <input type="text" id="emgName" name="emgName" />
+        </div>
+        <div class="field">
+          <label for="emgRelation" data-i18n="lblEmgRel">नाते :</label>
+          <input type="text" id="emgRelation" name="emgRelation" />
+        </div>
+        <div class="field">
+          <label for="emgMobile" data-i18n="lblEmgMobile">मोबाईल :</label>
+          <input type="tel" id="emgMobile" name="emgMobile" />
+        </div>
+      </div>
+    </section>
+
+    <div class="submit-bar">
+      <button type="submit" class="btn btn-primary" id="btnSubmitForm" data-i18n="btnSubmit">अर्ज सबमिट करा (Submit Form)</button>
+      <div id="submitStatus" class="submit-status" aria-live="polite"></div>
+    </div>
+
+    <footer class="form-footer">
+      <p class="footer-org" data-i18n="footerOrg">वंजारी समाज सेवा मंडळ, जालना</p>
+      <p class="footer-motto" data-i18n="footerMotto">ध्येय : समाजाचे संघटन, शिक्षण, प्रबोधन आणि सर्वांगीण विकास.</p>
+    </footer>
+  </form>
+
+  <script>
+    const TRANSLATIONS = {
+      mr: {
+        pageTitle: "वंजारी समाज सेवा मंडळ, जालना - सभासद नोंदणी व कौटुंबिक माहिती अर्ज",
+        btnReset: "अर्ज रिकामा करा (Reset)",
+        btnPrint: "प्रिंट करा / PDF सेव्ह करा",
+        orgTitle: "वंजारी समाज सेवा मंडळ, जालना",
+        formSubtitle: "सभासद नोंदणी व कौटुंबिक माहिती अर्ज",
+        regNoLabel: "सभासद नोंदणी क्रमांक :",
+        sec1Title: "१. अर्जदाराची वैयक्तिक माहिती",
+        lblFullName: "1. संपूर्ण नाव :",
+        lblFatherHusband: "2. वडिलांचे / पतीचे नाव :",
+        lblDob: "3. जन्मतारीख :",
+        lblAge: "4. वय :",
+        lblGender: "5. लिंग :",
+        genderMale: "पुरुष",
+        genderFemale: "महिला",
+        genderOther: "इतर",
+        lblBloodGroup: "6. रक्तगट :",
+        optSelect: "-- निवडा --",
+        lblMobile: "7. मोबाईल क्रमांक :",
+        lblWhatsapp: "8. व्हॉट्सॲप क्रमांक :",
+        lblEmail: "9. ई-मेल (असल्यास) :",
+        lblAddress: "10. सध्याचा संपूर्ण पत्ता :",
+        lblTaluka: "11. तालुका :",
+        lblDistrict: "जिल्हा :",
+        defaultDistrict: "जालना",
+        lblVillage: "12. मूळ गाव :",
+        optTalukaPlaceholder: "-- तालुका निवडा --",
+        optVillagePlaceholder: "-- गाव निवडा --",
+        optVillageSelectTalukaFirst: "-- प्रथम तालुका निवडा --",
+        optOther: "इतर (स्वतः लिहा)",
+        phTalukaOther: "इतर तालुका लिहा",
+        phVillageOther: "इतर गाव लिहा",
+        lblEducation: "13. शैक्षणिक पात्रता :",
+        lblOccupation: "14. व्यवसाय / नोकरी :",
+        lblWorkplace: "15. व्यवसायाचे ठिकाण :",
+        sec2Title: "२. कौटुंबिक माहिती",
+        sec2Note: "कुटुंबातील सर्व सदस्यांची माहिती खालीलप्रमाणे भरावी.",
+        thSrNo: "अ.क्र.",
+        thFamName: "सदस्याचे संपूर्ण नाव",
+        thRelation: "नाते",
+        thAge: "वय",
+        thEducation: "शिक्षण",
+        thOccupation: "व्यवसाय",
+        sec3Title: "३. कुटुंबासंबंधी अतिरिक्त माहिती",
+        lblTotalMembers: "1. कुटुंबातील एकूण सदस्य संख्या :",
+        lblWorkingMembers: "2. कुटुंबातील नोकरी करणारे सदस्य :",
+        lblGovtMembers: "3. शासकीय सेवेत असलेले सदस्य :",
+        lblHigherEduMembers: "4. उच्च शिक्षण घेत असलेले सदस्य :",
+        lblOfficerMembers: "5. शासकीय / खासगी क्षेत्रातील अधिकारी :",
+        lblBusinessMembers: "6. उद्योजक / व्यावसायिक :",
+        lblFarmingMembers: "7. शेती करणारे सदस्य :",
+        lblProfMembers: "8. डॉक्टर / इंजिनिअर / वकील / शिक्षक इत्यादी व्यावसायिक :",
+        sec4Title: "४. सामाजिक व संस्थात्मक माहिती",
+        lblWorkedBefore: "1. यापूर्वी कोणत्याही सामाजिक संस्थेत कार्य केले आहे का?",
+        optYes: "होय",
+        optNo: "नाही",
+        lblPrevOrg: "2. असल्यास संस्थेचे नाव :",
+        lblContribute: "3. समाजासाठी कोणत्या क्षेत्रात योगदान देऊ इच्छिता?",
+        chkEdu: "शिक्षण व विद्यार्थी मार्गदर्शन",
+        chkHealth: "आरोग्य व वैद्यकीय मदत",
+        chkEmp: "रोजगार व व्यवसाय मार्गदर्शन",
+        chkWomen: "महिला सक्षमीकरण",
+        chkYouth: "युवक संघटन",
+        chkNeedy: "गरजू व गरीब कुटुंबांना मदत",
+        chkMarriage: "विवाह व कौटुंबिक मार्गदर्शन",
+        chkOther: "इतर :",
+        sec5Title: "५. आपत्कालीन संपर्क",
+        lblEmgName: "संपर्क व्यक्तीचे नाव :",
+        lblEmgRel: "नाते :",
+        lblEmgMobile: "मोबाईल :",
+        btnSubmit: "अर्ज सबमिट करा (Submit Form)",
+        msgSubmitting: "माहिती पाठवली जात आहे...",
+        msgSubmitSuccess: "अर्ज यशस्वीरित्या सबमिट झाला आहे! धन्यवाद.",
+        msgSubmitNotConfigured: "Google Apps Script Web App URL सेट केलेली नाही. कृपया google-apps-script.gs डिप्लॉय करून URL पेस्ट करा.",
+        msgSubmitError: "अर्ज पाठवताना त्रुटी आली. कृपया पुन्हा प्रयत्न करा.",
+        footerOrg: "वंजारी समाज सेवा मंडळ, जालना",
+        footerMotto: "ध्येय : समाजाचे संघटन, शिक्षण, प्रबोधन आणि सर्वांगीण विकास.",
+        phDate: "दि. / म. / वर्ष"
+      },
+      en: {
+        pageTitle: "Vanjari Samaj Seva Mandal, Jalna - Membership Registration & Family Information Form",
+        btnReset: "Reset Form",
+        btnPrint: "Print / Save as PDF",
+        orgTitle: "Vanjari Samaj Seva Mandal, Jalna",
+        formSubtitle: "Membership Registration & Family Information Form",
+        regNoLabel: "Membership Reg. No. :",
+        sec1Title: "1. Applicant Personal Information",
+        lblFullName: "1. Full Name :",
+        lblFatherHusband: "2. Father's / Husband's Name :",
+        lblDob: "3. Date of Birth :",
+        lblAge: "4. Age :",
+        lblGender: "5. Gender :",
+        genderMale: "Male",
+        genderFemale: "Female",
+        genderOther: "Other",
+        lblBloodGroup: "6. Blood Group :",
+        optSelect: "-- Select --",
+        lblMobile: "7. Mobile Number :",
+        lblWhatsapp: "8. WhatsApp Number :",
+        lblEmail: "9. Email (if any) :",
+        lblAddress: "10. Current Full Address :",
+        lblTaluka: "11. Taluka :",
+        lblDistrict: "District :",
+        defaultDistrict: "Jalna",
+        lblVillage: "12. Native Village :",
+        optTalukaPlaceholder: "-- Select Taluka --",
+        optVillagePlaceholder: "-- Select Village --",
+        optVillageSelectTalukaFirst: "-- Select Taluka First --",
+        optOther: "Other (Enter manually)",
+        phTalukaOther: "Enter Taluka name",
+        phVillageOther: "Enter Village name",
+        lblEducation: "13. Educational Qualification :",
+        lblOccupation: "14. Occupation / Job :",
+        lblWorkplace: "15. Workplace / Business Address :",
+        sec2Title: "2. Family Information",
+        sec2Note: "Please fill in the details of all family members below.",
+        thSrNo: "Sr. No.",
+        thFamName: "Member's Full Name",
+        thRelation: "Relation",
+        thAge: "Age",
+        thEducation: "Education",
+        thOccupation: "Occupation",
+        sec3Title: "3. Additional Family Information",
+        lblTotalMembers: "1. Total family members :",
+        lblWorkingMembers: "2. Employed / working members :",
+        lblGovtMembers: "3. Members in government service :",
+        lblHigherEduMembers: "4. Members pursuing higher education :",
+        lblOfficerMembers: "5. Officers in govt. / private sector :",
+        lblBusinessMembers: "6. Entrepreneurs / Businesspersons :",
+        lblFarmingMembers: "7. Members engaged in farming :",
+        lblProfMembers: "8. Professionals (Doctor / Engineer / Lawyer / Teacher, etc.) :",
+        sec4Title: "4. Social & Organizational Information",
+        lblWorkedBefore: "1. Have you previously worked in any social organization?",
+        optYes: "Yes",
+        optNo: "No",
+        lblPrevOrg: "2. If yes, name of the organization :",
+        lblContribute: "3. In which areas would you like to contribute to the community?",
+        chkEdu: "Education & Student Guidance",
+        chkHealth: "Health & Medical Aid",
+        chkEmp: "Employment & Business Guidance",
+        chkWomen: "Women Empowerment",
+        chkYouth: "Youth Organization",
+        chkNeedy: "Help for Needy & Poor Families",
+        chkMarriage: "Marriage & Family Guidance",
+        chkOther: "Other :",
+        sec5Title: "5. Emergency Contact",
+        lblEmgName: "Contact Person Name :",
+        lblEmgRel: "Relation :",
+        lblEmgMobile: "Mobile :",
+        btnSubmit: "Submit Form",
+        msgSubmitting: "Submitting form...",
+        msgSubmitSuccess: "Form submitted successfully! Thank you.",
+        msgSubmitNotConfigured: "Google Apps Script Web App URL is not configured yet. Please deploy google-apps-script.gs and paste the URL.",
+        msgSubmitError: "Error submitting form. Please try again.",
+        footerOrg: "Vanjari Samaj Seva Mandal, Jalna",
+        footerMotto: "Motto: Community Unity, Education, Enlightenment, and All-Round Development.",
+        phDate: "DD / MM / YYYY"
+      }
+    };
+
+    const TALUKA_DATA = {
+      Jalna: {
+        mr: "जालना",
+        en: "Jalna",
+        villages: [
+          { mr: "अहंकार देऊळगाव", en: "Ahankar Deulgaon" },
+          { mr: "अंतरवाला", en: "Antarwala" },
+          { mr: "भिलपुरी", en: "Bhilpuri" },
+          { mr: "चिंचोली", en: "Chincholi" },
+          { mr: "दहिफळ", en: "Dahiphal" },
+          { mr: "डोंगरगाव", en: "Dongargaon" },
+          { mr: "गोलापांग्री", en: "Golapangri" },
+          { mr: "हस्ते पिंप्री", en: "Haste Pipri" },
+          { mr: "जालना", en: "Jalna" },
+          { mr: "जामवाडी", en: "Jamwadi" },
+          { mr: "कडवंची", en: "Kadwanchi" },
+          { mr: "कर्जत", en: "Karjat" },
+          { mr: "खरपुडी", en: "Kharpudi" },
+          { mr: "कुंभेफळ", en: "Kumbhephal" },
+          { mr: "मानेगाव", en: "Manegaon" },
+          { mr: "मावसगाव", en: "Mawasgaon" },
+          { mr: "नागेवाडी", en: "Nagewadi" },
+          { mr: "नंदापूर", en: "Nandapur" },
+          { mr: "नेर", en: "Ner" },
+          { mr: "निलज", en: "Nilaj" },
+          { mr: "पिरपिंपळगाव", en: "Pirpimpalgaon" },
+          { mr: "रामनगर", en: "Ramnagar" },
+          { mr: "रेवगाव", en: "Revgaon" },
+          { mr: "रोहनवाडी", en: "Rohanwadi" },
+          { mr: "सारवाडी", en: "Sarwadi" },
+          { mr: "सेवली", en: "Sevali" },
+          { mr: "शेलगाव", en: "Shelgaon" },
+          { mr: "सिंदखेड", en: "Sindkhed" },
+          { mr: "तांदुळवाडी", en: "Tandulwadi" },
+          { mr: "विरेगाव", en: "Viregaon" },
+          { mr: "वाघ्रुळ", en: "Waghrul" }
+        ]
+      },
+      Ambad: {
+        mr: "अंबड",
+        en: "Ambad",
+        villages: [
+          { mr: "आलमगाव", en: "Alamgaon" },
+          { mr: "अंबड", en: "Ambad" },
+          { mr: "अंतरवाली सराटी", en: "Antarwali Sarati" },
+          { mr: "भालगाव", en: "Bhalgaon" },
+          { mr: "चिंचखेड", en: "Chinchkhed" },
+          { mr: "दहिपुरी", en: "Dahipuri" },
+          { mr: "धनगर पिंप्री", en: "Dhangar Pimpri" },
+          { mr: "दुधपुरी", en: "Dudhpuri" },
+          { mr: "घुंगर्डे हादगाव", en: "Ghungarde Hadgaon" },
+          { mr: "गोंदी", en: "Gondi" },
+          { mr: "हस्त पोखरी", en: "Hast Pokhari" },
+          { mr: "जामखेड", en: "Jamkhed" },
+          { mr: "कौडगाव", en: "Kaudgaon" },
+          { mr: "लसुरा", en: "Lasura" },
+          { mr: "मठपिंपळगाव", en: "Mathpimpalgaon" },
+          { mr: "पाचोड", en: "Pachod" },
+          { mr: "पारनेर", en: "Parner" },
+          { mr: "पाथरवाला", en: "Patharwala" },
+          { mr: "रोहिलागड", en: "Rohilagad" },
+          { mr: "शहागड", en: "Shahagad" },
+          { mr: "सुखापुरी", en: "Sukhapuri" },
+          { mr: "वडीगोद्री", en: "Vadigodri" }
+        ]
+      },
+      Bhokardan: {
+        mr: "भोकरदन",
+        en: "Bhokardan",
+        villages: [
+          { mr: "अन्वा", en: "Anwa" },
+          { mr: "बनोटी", en: "Banoti" },
+          { mr: "भोकरदन", en: "Bhokardan" },
+          { mr: "चंदई", en: "Chandai" },
+          { mr: "दानापूर", en: "Danapur" },
+          { mr: "गणेशपुरी", en: "Ganeshpuri" },
+          { mr: "हसनाबाद", en: "Hasnabad" },
+          { mr: "जावखेडा", en: "Javkheda" },
+          { mr: "केदारखेडा", en: "Kedarkheda" },
+          { mr: "कोठा", en: "Kotha" },
+          { mr: "लोणगाव", en: "Longaon" },
+          { mr: "मालखेडा", en: "Malkheda" },
+          { mr: "नाळणी", en: "Nalni" },
+          { mr: "पळसखेडा", en: "Palaskheda" },
+          { mr: "पारध", en: "Paradh" },
+          { mr: "पिंपळगाव जालंधर", en: "Pimpalgaon Jalandhar" },
+          { mr: "पिंपळगाव रेणुकाई", en: "Pimpalgaon Renukai" },
+          { mr: "राजूर", en: "Rajur" },
+          { mr: "सिपोरा", en: "Sipora" },
+          { mr: "तडळी", en: "Tadali" },
+          { mr: "वसडी", en: "Vasadi" },
+          { mr: "वालसावंगी", en: "Walsawangi" }
+        ]
+      },
+      Badnapur: {
+        mr: "बदनापूर",
+        en: "Badnapur",
+        villages: [
+          { mr: "आष्टी", en: "Ashti" },
+          { mr: "बदनापूर", en: "Badnapur" },
+          { mr: "दाभाडी", en: "Dabhadi" },
+          { mr: "देवगाव", en: "Deogaon" },
+          { mr: "डोंगरगाव", en: "Dhongargaon" },
+          { mr: "धोत्रे", en: "Dhotre" },
+          { mr: "गेवराई बाजार", en: "Gevrai Bazar" },
+          { mr: "जवसगाव", en: "Jawasgaon" },
+          { mr: "कंदारी", en: "Kandari" },
+          { mr: "कासारवाडी", en: "Kasarwadi" },
+          { mr: "खडगाव", en: "Khadgaon" },
+          { mr: "कोळगव्हाण", en: "Kolgavhan" },
+          { mr: "कुंभारवाडी", en: "Kumbharwadi" },
+          { mr: "मालेगाव", en: "Malegaon" },
+          { mr: "नागापूर", en: "Nagapur" },
+          { mr: "नांद्रा", en: "Nandra" },
+          { mr: "राजेवाडी", en: "Rajewadi" },
+          { mr: "रोशनगाव", en: "Roshangaon" },
+          { mr: "शेलगाव", en: "Shelgaon" },
+          { mr: "सोमठाणा", en: "Somthana" },
+          { mr: "वाडी", en: "Wadi" }
+        ]
+      },
+      Ghansawangi: {
+        mr: "घनसावंगी",
+        en: "Ghansawangi",
+        villages: [
+          { mr: "अंतरवाली टेंभी", en: "Antarwali Tembhi" },
+          { mr: "बोदेगाव", en: "Bodegaon" },
+          { mr: "डोनसी", en: "Donsi" },
+          { mr: "घनसावंगी", en: "Ghansawangi" },
+          { mr: "गुरुपिंप्री", en: "Gurupimpri" },
+          { mr: "जांब समर्थ", en: "Jamb Samarth" },
+          { mr: "कुंभार पिंपळगाव", en: "Kumbhar Pimpalgaon" },
+          { mr: "मसेगाव", en: "Masegaon" },
+          { mr: "मूर्ती", en: "Murti" },
+          { mr: "पारडगाव", en: "Paradgaon" },
+          { mr: "राहेड", en: "Rahed" },
+          { mr: "रजतगाव", en: "Rajatgaon" },
+          { mr: "रांजणी", en: "Ranjani" },
+          { mr: "राणीमोहा", en: "Ranimoha" },
+          { mr: "तीर्थपुरी", en: "Tirthpuri" },
+          { mr: "उक्कडगाव", en: "Ukkadgaon" },
+          { mr: "वझर", en: "Wazar" }
+        ]
+      },
+      Jafrabad: {
+        mr: "जाफराबाद",
+        en: "Jafrabad",
+        villages: [
+          { mr: "अकोला", en: "Akola" },
+          { mr: "भारज", en: "Bharaj" },
+          { mr: "देऊळगाव उगले", en: "Deulgaon Ugle" },
+          { mr: "गारखेडा", en: "Garkheda" },
+          { mr: "जाफराबाद", en: "Jafrabad" },
+          { mr: "जानेफळ", en: "Janephal" },
+          { mr: "कल्याणी", en: "Kalyani" },
+          { mr: "कोळसी", en: "Kolsi" },
+          { mr: "माहोरा", en: "Mahora" },
+          { mr: "मित्रोली", en: "Mitroli" },
+          { mr: "नांदखेडा", en: "Nandkheda" },
+          { mr: "पासोडी", en: "Pasodi" },
+          { mr: "पिंपळगाव", en: "Pimpalgaon" },
+          { mr: "सावंगी", en: "Sawangi" },
+          { mr: "टेंभुर्णी", en: "Tembhurni" },
+          { mr: "वरूड", en: "Varud" },
+          { mr: "वरखेड", en: "Warkhed" }
+        ]
+      },
+      Mantha: {
+        mr: "मंठा",
+        en: "Mantha",
+        villages: [
+          { mr: "चिंचखेड", en: "Chinchkhed" },
+          { mr: "देऊळगाव गडा", en: "Deulgaon Gada" },
+          { mr: "धनगरवाडी", en: "Dhangarwadi" },
+          { mr: "धामणगाव", en: "Dhamangaon" },
+          { mr: "गेवराई", en: "Gevrai" },
+          { mr: "हेळस", en: "Helas" },
+          { mr: "जयपूर", en: "Jaipur" },
+          { mr: "खातेगाव", en: "Khategaon" },
+          { mr: "खोरड", en: "Khorad" },
+          { mr: "मंठा", en: "Mantha" },
+          { mr: "पांगरी", en: "Pangri" },
+          { mr: "पाटोदा", en: "Patoda" },
+          { mr: "पोखरी", en: "Pokhari" },
+          { mr: "सावरगाव", en: "Savargaon" },
+          { mr: "तळणी", en: "Talni" },
+          { mr: "टोकवाडी", en: "Tokwadi" },
+          { mr: "उस्वद", en: "Uswad" },
+          { mr: "वझर सरकाटे", en: "Wazar Sarkate" }
+        ]
+      },
+      Partur: {
+        mr: "परतूर",
+        en: "Partur",
+        villages: [
+          { mr: "आष्टी", en: "Ashti" },
+          { mr: "बाभुळगाव", en: "Babhulgaon" },
+          { mr: "ब्राह्मणगाव", en: "Brahmangaon" },
+          { mr: "दैठणा", en: "Daithana" },
+          { mr: "धनगरवाडी", en: "Dhangarwadi" },
+          { mr: "कारंजा", en: "Karanja" },
+          { mr: "खंडवी", en: "Khandvi" },
+          { mr: "किन्होळा", en: "Kinhola" },
+          { mr: "पांगरी", en: "Pangri" },
+          { mr: "परतूर", en: "Partur" },
+          { mr: "राहाटी", en: "Rahati" },
+          { mr: "सातोना", en: "Satona" },
+          { mr: "सिरखेड", en: "Sirkhed" },
+          { mr: "सृष्टी", en: "Shrishti" },
+          { mr: "उस्वद", en: "Uswad" },
+          { mr: "वाटूर", en: "Watur" },
+          { mr: "येडशी", en: "Yedshi" }
+        ]
+      }
+    };
+
+    const MARATHI_DIGITS = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+    let currentLang = "mr";
+
+    function toMarathiDigits(numStr) {
+      return String(numStr).replace(/\d/g, (d) => MARATHI_DIGITS[Number(d)]);
+    }
+
+    function populateTalukas() {
+      const talukaSelect = document.getElementById("taluka");
+      const prevVal = talukaSelect.value;
+      const t = TRANSLATIONS[currentLang];
+
+      talukaSelect.innerHTML = "";
+      const defaultOpt = document.createElement("option");
+      defaultOpt.value = "";
+      defaultOpt.textContent = t.optTalukaPlaceholder;
+      talukaSelect.appendChild(defaultOpt);
+
+      Object.keys(TALUKA_DATA).forEach((key) => {
+        const opt = document.createElement("option");
+        opt.value = key;
+        opt.textContent = TALUKA_DATA[key][currentLang];
+        talukaSelect.appendChild(opt);
+      });
+
+      const otherOpt = document.createElement("option");
+      otherOpt.value = "__other__";
+      otherOpt.textContent = t.optOther;
+      talukaSelect.appendChild(otherOpt);
+
+      talukaSelect.value = prevVal;
+    }
+
+    function populateVillages() {
+      const talukaKey = document.getElementById("taluka").value;
+      const villageSelect = document.getElementById("nativeVillage");
+      const prevVal = villageSelect.value;
+      const t = TRANSLATIONS[currentLang];
+
+      villageSelect.innerHTML = "";
+      const defaultOpt = document.createElement("option");
+      defaultOpt.value = "";
+
+      if (!talukaKey) {
+        defaultOpt.textContent = t.optVillageSelectTalukaFirst;
+        villageSelect.appendChild(defaultOpt);
+        return;
+      }
+
+      defaultOpt.textContent = t.optVillagePlaceholder;
+      villageSelect.appendChild(defaultOpt);
+
+      if (TALUKA_DATA[talukaKey]) {
+        const sortedVillages = [...TALUKA_DATA[talukaKey].villages].sort((a, b) =>
+          a[currentLang].localeCompare(b[currentLang], currentLang)
+        );
+        sortedVillages.forEach((v) => {
+          const opt = document.createElement("option");
+          opt.value = v.en;
+          opt.textContent = v[currentLang];
+          villageSelect.appendChild(opt);
+        });
+      }
+
+      const otherOpt = document.createElement("option");
+      otherOpt.value = "__other__";
+      otherOpt.textContent = t.optOther;
+      villageSelect.appendChild(otherOpt);
+
+      if (Array.from(villageSelect.options).some((o) => o.value === prevVal)) {
+        villageSelect.value = prevVal;
+      } else {
+        villageSelect.value = "";
+      }
+    }
+
+    function onTalukaChange() {
+      const talukaVal = document.getElementById("taluka").value;
+      const talukaOtherInput = document.getElementById("talukaOther");
+      const villageOtherInput = document.getElementById("nativeVillageOther");
+
+      if (talukaVal === "__other__") {
+        talukaOtherInput.classList.remove("hidden");
+      } else {
+        talukaOtherInput.classList.add("hidden");
+        talukaOtherInput.value = "";
+      }
+
+      document.getElementById("nativeVillage").value = "";
+      villageOtherInput.classList.add("hidden");
+      villageOtherInput.value = "";
+
+      populateVillages();
+    }
+
+    function onVillageChange() {
+      const villageVal = document.getElementById("nativeVillage").value;
+      const villageOtherInput = document.getElementById("nativeVillageOther");
+
+      if (villageVal === "__other__") {
+        villageOtherInput.classList.remove("hidden");
+      } else {
+        villageOtherInput.classList.add("hidden");
+        villageOtherInput.value = "";
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const t = TRANSLATIONS[lang];
+
+      document.documentElement.lang = lang;
+      document.title = t.pageTitle;
+
+      document.getElementById("btnLangMr").classList.toggle("active", lang === "mr");
+      document.getElementById("btnLangEn").classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key] !== undefined) {
+          el.textContent = t[key];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (t[key] !== undefined) {
+          el.placeholder = t[key];
+        }
+      });
+
+      document.querySelectorAll("td.sr-col[data-sr]").forEach((el) => {
+        const sr = el.getAttribute("data-sr");
+        el.textContent = lang === "mr" ? toMarathiDigits(sr) : sr;
+      });
+
+      const districtInput = document.getElementById("district");
+      if (districtInput.value === TRANSLATIONS.mr.defaultDistrict || districtInput.value === TRANSLATIONS.en.defaultDistrict) {
+        districtInput.value = t.defaultDistrict;
+      }
+
+      populateTalukas();
+      populateVillages();
+    }
+
+    function resetForm() {
+      document.getElementById("membershipForm").reset();
+      document.getElementById("district").value = TRANSLATIONS[currentLang].defaultDistrict;
+      document.getElementById("talukaOther").classList.add("hidden");
+      document.getElementById("nativeVillageOther").classList.add("hidden");
+      const statusEl = document.getElementById("submitStatus");
+      statusEl.textContent = "";
+      statusEl.className = "submit-status";
+      populateTalukas();
+      populateVillages();
+    }
+
+    // Paste your deployed Google Apps Script Web App URL here:
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxHNkpOZSdHtTEGhkvdF1e2rnvXvbMpAwsYivAxM9RHVBMtp5hBJ1fys0GHE0RyVJe0/exec";
+
+    function collectFormPayload() {
+      const form = document.getElementById("membershipForm");
+      const fd = new FormData(form);
+
+      let taluka = fd.get("taluka") || "";
+      if (taluka === "__other__") {
+        taluka = fd.get("talukaOther") || "";
+      }
+
+      let nativeVillage = fd.get("nativeVillage") || "";
+      if (nativeVillage === "__other__") {
+        nativeVillage = fd.get("nativeVillageOther") || "";
+      }
+
+      const familyList = [];
+      for (let i = 1; i <= 8; i++) {
+        const name = (fd.get(`fam_name_${i}`) || "").trim();
+        const rel = (fd.get(`fam_rel_${i}`) || "").trim();
+        const age = (fd.get(`fam_age_${i}`) || "").trim();
+        const edu = (fd.get(`fam_edu_${i}`) || "").trim();
+        const occ = (fd.get(`fam_occ_${i}`) || "").trim();
+        if (name || rel || age || edu || occ) {
+          familyList.push(`${i}. ${name} (${rel}, ${age}, ${edu}, ${occ})`);
+        }
+      }
+
+      const contributions = fd.getAll("contribution").map((val) => {
+        if (val === "इतर") {
+          const otherText = (fd.get("contributionOther") || "").trim();
+          return otherText ? `इतर: ${otherText}` : val;
+        }
+        return val;
+      });
+
+      return {
+        regNo: fd.get("regNo") || "",
+        fullName: fd.get("fullName") || "",
+        fatherHusbandName: fd.get("fatherHusbandName") || "",
+        dob: fd.get("dob") || "",
+        age: fd.get("age") || "",
+        gender: fd.get("gender") || "",
+        bloodGroup: fd.get("bloodGroup") || "",
+        mobile: fd.get("mobile") || "",
+        whatsapp: fd.get("whatsapp") || "",
+        email: fd.get("email") || "",
+        address: fd.get("address") || "",
+        taluka,
+        district: fd.get("district") || "",
+        nativeVillage,
+        education: fd.get("education") || "",
+        occupation: fd.get("occupation") || "",
+        workplace: fd.get("workplace") || "",
+        familyMembersSummary: familyList.join(" | "),
+        totalMembers: fd.get("totalMembers") || "",
+        workingMembers: fd.get("workingMembers") || "",
+        govtMembers: fd.get("govtMembers") || "",
+        higherEduMembers: fd.get("higherEduMembers") || "",
+        officerMembers: fd.get("officerMembers") || "",
+        businessMembers: fd.get("businessMembers") || "",
+        farmingMembers: fd.get("farmingMembers") || "",
+        profMembers: fd.get("profMembers") || "",
+        workedBefore: fd.get("workedBefore") || "",
+        prevOrgName: fd.get("prevOrgName") || "",
+        contribution: contributions.join(", "),
+        emgName: fd.get("emgName") || "",
+        emgRelation: fd.get("emgRelation") || "",
+        emgMobile: fd.get("emgMobile") || ""
+      };
+    }
+
+    document.getElementById("membershipForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const t = TRANSLATIONS[currentLang];
+      const statusEl = document.getElementById("submitStatus");
+      const submitBtn = document.getElementById("btnSubmitForm");
+
+      if (!GOOGLE_SCRIPT_URL) {
+        statusEl.textContent = t.msgSubmitNotConfigured;
+        statusEl.className = "submit-status error";
+        return;
+      }
+
+      statusEl.textContent = t.msgSubmitting;
+      statusEl.className = "submit-status";
+      submitBtn.disabled = true;
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(collectFormPayload())
+        });
+        statusEl.textContent = t.msgSubmitSuccess;
+        statusEl.className = "submit-status success";
+      } catch (err) {
+        statusEl.textContent = t.msgSubmitError;
+        statusEl.className = "submit-status error";
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+
+    // Initialize dropdowns on load
+    populateTalukas();
+    populateVillages();
+  </script>
+</body>
+</html>
