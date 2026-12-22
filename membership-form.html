@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>वंजारी समाज सेवा मंडळ, जालना - सभासद नोंदणी व कौटुंबिक माहिती अर्ज</title>
+  <title>à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾ - à¤¸à¤­à¤¾à¤¸à¤¦ à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤…à¤°à¥à¤œ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -474,62 +474,58 @@
 <body>
   <div class="toolbar">
     <div class="lang-switcher" role="group" aria-label="Language Switcher">
-      <button type="button" class="lang-btn active" id="btnLangMr" onclick="setLanguage('mr')">मराठी</button>
+      <button type="button" class="lang-btn active" id="btnLangMr" onclick="setLanguage('mr')">à¤®à¤°à¤¾à¤ à¥€</button>
       <button type="button" class="lang-btn" id="btnLangEn" onclick="setLanguage('en')">English</button>
     </div>
     <div class="toolbar-actions">
-      <button type="button" class="btn btn-secondary" data-i18n="btnReset" onclick="resetForm()">अर्ज रिकामा करा (Reset)</button>
-      <button type="button" class="btn btn-primary" data-i18n="btnPrint" onclick="window.print()">प्रिंट करा / PDF सेव्ह करा</button>
+      <button type="button" class="btn btn-secondary" data-i18n="btnReset" onclick="resetForm()">à¤…à¤°à¥à¤œ à¤°à¤¿à¤•à¤¾à¤®à¤¾ à¤•à¤°à¤¾ (Reset)</button>
+      <button type="button" class="btn btn-primary" data-i18n="btnPrint" onclick="window.print()">à¤ªà¥à¤°à¤¿à¤‚à¤Ÿ à¤•à¤°à¤¾ / PDF à¤¸à¥‡à¤µà¥à¤¹ à¤•à¤°à¤¾</button>
     </div>
   </div>
 
   <form id="membershipForm" class="form-container">
     <header class="form-header">
-      <h1 class="org-title" data-i18n="orgTitle">वंजारी समाज सेवा मंडळ, जालना</h1>
-      <div class="form-subtitle" data-i18n="formSubtitle">सभासद नोंदणी व कौटुंबिक माहिती अर्ज</div>
-      <div class="reg-row">
-        <label for="regNo" data-i18n="regNoLabel">सभासद नोंदणी क्रमांक :</label>
-        <input type="text" id="regNo" name="regNo" />
-      </div>
+      <h1 class="org-title" data-i18n="orgTitle">à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾</h1>
+      <div class="form-subtitle" data-i18n="formSubtitle">à¤¸à¤­à¤¾à¤¸à¤¦ à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤…à¤°à¥à¤œ</div>
     </header>
 
-    <!-- १. अर्जदाराची वैयक्तिक माहिती -->
+    <!-- à¥§. à¤…à¤°à¥à¤œà¤¦à¤¾à¤°à¤¾à¤šà¥€ à¤µà¥ˆà¤¯à¤•à¥à¤¤à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ -->
     <section class="section">
-      <h2 class="section-title" data-i18n="sec1Title">१. अर्जदाराची वैयक्तिक माहिती</h2>
+      <h2 class="section-title" data-i18n="sec1Title">à¥§. à¤…à¤°à¥à¤œà¤¦à¤¾à¤°à¤¾à¤šà¥€ à¤µà¥ˆà¤¯à¤•à¥à¤¤à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€</h2>
       <div class="grid-2">
         <div class="field full">
-          <label for="fullName" data-i18n="lblFullName">1. संपूर्ण नाव :</label>
+          <label for="fullName" data-i18n="lblFullName">1. à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤¨à¤¾à¤µ :</label>
           <input type="text" id="fullName" name="fullName" required />
         </div>
 
         <div class="field full">
-          <label for="fatherHusbandName" data-i18n="lblFatherHusband">2. वडिलांचे / पतीचे नाव :</label>
+          <label for="fatherHusbandName" data-i18n="lblFatherHusband">2. à¤µà¤¡à¤¿à¤²à¤¾à¤‚à¤šà¥‡ / à¤ªà¤¤à¥€à¤šà¥‡ à¤¨à¤¾à¤µ :</label>
           <input type="text" id="fatherHusbandName" name="fatherHusbandName" />
         </div>
 
         <div class="field">
-          <label for="dob" data-i18n="lblDob">3. जन्मतारीख :</label>
-          <input type="text" id="dob" name="dob" data-i18n-placeholder="phDate" placeholder="दि. / म. / वर्ष" />
+          <label for="dob" data-i18n="lblDob">3. à¤œà¤¨à¥à¤®à¤¤à¤¾à¤°à¥€à¤– :</label>
+          <input type="date" id="dob" name="dob" />
         </div>
 
         <div class="field">
-          <label for="age" data-i18n="lblAge">4. वय :</label>
+          <label for="age" data-i18n="lblAge">4. à¤µà¤¯ :</label>
           <input type="number" id="age" name="age" min="0" max="120" />
         </div>
 
         <div class="field">
-          <label data-i18n="lblGender">5. लिंग :</label>
+          <label data-i18n="lblGender">5. à¤²à¤¿à¤‚à¤— :</label>
           <div class="inline-group">
-            <label class="radio-label"><input type="radio" name="gender" value="पुरुष" /> <span data-i18n="genderMale">पुरुष</span></label>
-            <label class="radio-label"><input type="radio" name="gender" value="महिला" /> <span data-i18n="genderFemale">महिला</span></label>
-            <label class="radio-label"><input type="radio" name="gender" value="इतर" /> <span data-i18n="genderOther">इतर</span></label>
+            <label class="radio-label"><input type="radio" name="gender" value="à¤ªà¥à¤°à¥à¤·" /> <span data-i18n="genderMale">à¤ªà¥à¤°à¥à¤·</span></label>
+            <label class="radio-label"><input type="radio" name="gender" value="à¤®à¤¹à¤¿à¤²à¤¾" /> <span data-i18n="genderFemale">à¤®à¤¹à¤¿à¤²à¤¾</span></label>
+            <label class="radio-label"><input type="radio" name="gender" value="à¤‡à¤¤à¤°" /> <span data-i18n="genderOther">à¤‡à¤¤à¤°</span></label>
           </div>
         </div>
 
         <div class="field">
-          <label for="bloodGroup" data-i18n="lblBloodGroup">6. रक्तगट :</label>
+          <label for="bloodGroup" data-i18n="lblBloodGroup">6. à¤°à¤•à¥à¤¤à¤—à¤Ÿ :</label>
           <select id="bloodGroup" name="bloodGroup">
-            <option value="" data-i18n="optSelect">-- निवडा --</option>
+            <option value="" data-i18n="optSelect">-- à¤¨à¤¿à¤µà¤¡à¤¾ --</option>
             <option value="A+">A+</option>
             <option value="A-">A-</option>
             <option value="B+">B+</option>
@@ -542,82 +538,82 @@
         </div>
 
         <div class="field">
-          <label for="mobile" data-i18n="lblMobile">7. मोबाईल क्रमांक :</label>
+          <label for="mobile" data-i18n="lblMobile">7. à¤®à¥‹à¤¬à¤¾à¤ˆà¤² à¤•à¥à¤°à¤®à¤¾à¤‚à¤• :</label>
           <input type="tel" id="mobile" name="mobile" />
         </div>
 
         <div class="field">
-          <label for="whatsapp" data-i18n="lblWhatsapp">8. व्हॉट्सॲप क्रमांक :</label>
+          <label for="whatsapp" data-i18n="lblWhatsapp">8. à¤µà¥à¤¹à¥‰à¤Ÿà¥à¤¸à¥²à¤ª à¤•à¥à¤°à¤®à¤¾à¤‚à¤• :</label>
           <input type="tel" id="whatsapp" name="whatsapp" />
         </div>
 
         <div class="field full">
-          <label for="email" data-i18n="lblEmail">9. ई-मेल (असल्यास) :</label>
+          <label for="email" data-i18n="lblEmail">9. à¤ˆ-à¤®à¥‡à¤² (à¤…à¤¸à¤²à¥à¤¯à¤¾à¤¸) :</label>
           <input type="email" id="email" name="email" />
         </div>
 
         <div class="field full">
-          <label for="address" data-i18n="lblAddress">10. सध्याचा संपूर्ण पत्ता :</label>
+          <label for="address" data-i18n="lblAddress">10. à¤¸à¤§à¥à¤¯à¤¾à¤šà¤¾ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤ªà¤¤à¥à¤¤à¤¾ :</label>
           <input type="text" id="address" name="address" />
         </div>
 
         <div class="field">
-          <label for="taluka" data-i18n="lblTaluka">11. तालुका :</label>
+          <label for="taluka" data-i18n="lblTaluka">11. à¤¤à¤¾à¤²à¥à¤•à¤¾ :</label>
           <div class="field-stack">
             <select id="taluka" name="taluka" onchange="onTalukaChange()">
-              <option value="">-- तालुका निवडा --</option>
+              <option value="">-- à¤¤à¤¾à¤²à¥à¤•à¤¾ à¤¨à¤¿à¤µà¤¡à¤¾ --</option>
             </select>
-            <input type="text" id="talukaOther" name="talukaOther" class="hidden" data-i18n-placeholder="phTalukaOther" placeholder="इतर तालुका लिहा" />
+            <input type="text" id="talukaOther" name="talukaOther" class="hidden" data-i18n-placeholder="phTalukaOther" placeholder="à¤‡à¤¤à¤° à¤¤à¤¾à¤²à¥à¤•à¤¾ à¤²à¤¿à¤¹à¤¾" />
           </div>
-          <label for="district" data-i18n="lblDistrict">जिल्हा :</label>
-          <input type="text" id="district" name="district" value="जालना" />
+          <label for="district" data-i18n="lblDistrict">à¤œà¤¿à¤²à¥à¤¹à¤¾ :</label>
+          <input type="text" id="district" name="district" value="à¤œà¤¾à¤²à¤¨à¤¾" />
         </div>
 
         <div class="field">
-          <label for="nativeVillage" data-i18n="lblVillage">12. मूळ गाव :</label>
+          <label for="nativeVillage" data-i18n="lblVillage">12. à¤®à¥‚à¤³ à¤—à¤¾à¤µ :</label>
           <div class="field-stack">
             <select id="nativeVillage" name="nativeVillage" onchange="onVillageChange()">
-              <option value="">-- गाव निवडा --</option>
+              <option value="">-- à¤—à¤¾à¤µ à¤¨à¤¿à¤µà¤¡à¤¾ --</option>
             </select>
-            <input type="text" id="nativeVillageOther" name="nativeVillageOther" class="hidden" data-i18n-placeholder="phVillageOther" placeholder="इतर गाव लिहा" />
+            <input type="text" id="nativeVillageOther" name="nativeVillageOther" class="hidden" data-i18n-placeholder="phVillageOther" placeholder="à¤‡à¤¤à¤° à¤—à¤¾à¤µ à¤²à¤¿à¤¹à¤¾" />
           </div>
         </div>
 
         <div class="field">
-          <label for="education" data-i18n="lblEducation">13. शैक्षणिक पात्रता :</label>
+          <label for="education" data-i18n="lblEducation">13. à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ :</label>
           <input type="text" id="education" name="education" />
         </div>
 
         <div class="field">
-          <label for="occupation" data-i18n="lblOccupation">14. व्यवसाय / नोकरी :</label>
+          <label for="occupation" data-i18n="lblOccupation">14. à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ / à¤¨à¥‹à¤•à¤°à¥€ :</label>
           <input type="text" id="occupation" name="occupation" />
         </div>
 
         <div class="field full">
-          <label for="workplace" data-i18n="lblWorkplace">15. व्यवसायाचे ठिकाण :</label>
+          <label for="workplace" data-i18n="lblWorkplace">15. à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯à¤¾à¤šà¥‡ à¤ à¤¿à¤•à¤¾à¤£ :</label>
           <input type="text" id="workplace" name="workplace" />
         </div>
       </div>
     </section>
 
-    <!-- २. कौटुंबिक माहिती -->
+    <!-- à¥¨. à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ -->
     <section class="section">
-      <h2 class="section-title" data-i18n="sec2Title">२. कौटुंबिक माहिती</h2>
-      <p class="section-note" data-i18n="sec2Note">कुटुंबातील सर्व सदस्यांची माहिती खालीलप्रमाणे भरावी.</p>
+      <h2 class="section-title" data-i18n="sec2Title">à¥¨. à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€</h2>
+      <p class="section-note" data-i18n="sec2Note">à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤¸à¤°à¥à¤µ à¤¸à¤¦à¤¸à¥à¤¯à¤¾à¤‚à¤šà¥€ à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤–à¤¾à¤²à¥€à¤²à¤ªà¥à¤°à¤®à¤¾à¤£à¥‡ à¤­à¤°à¤¾à¤µà¥€.</p>
       <table class="family-table">
         <thead>
           <tr>
-            <th data-i18n="thSrNo">अ.क्र.</th>
-            <th data-i18n="thFamName">सदस्याचे संपूर्ण नाव</th>
-            <th data-i18n="thRelation">नाते</th>
-            <th style="width: 72px;" data-i18n="thAge">वय</th>
-            <th data-i18n="thEducation">शिक्षण</th>
-            <th data-i18n="thOccupation">व्यवसाय</th>
+            <th data-i18n="thSrNo">à¤….à¤•à¥à¤°.</th>
+            <th data-i18n="thFamName">à¤¸à¤¦à¤¸à¥à¤¯à¤¾à¤šà¥‡ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤¨à¤¾à¤µ</th>
+            <th data-i18n="thRelation">à¤¨à¤¾à¤¤à¥‡</th>
+            <th style="width: 72px;" data-i18n="thAge">à¤µà¤¯</th>
+            <th data-i18n="thEducation">à¤¶à¤¿à¤•à¥à¤·à¤£</th>
+            <th data-i18n="thOccupation">à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="sr-col" data-sr="1">१</td>
+            <td class="sr-col" data-sr="1">à¥§</td>
             <td><input type="text" name="fam_name_1" /></td>
             <td><input type="text" name="fam_rel_1" /></td>
             <td><input type="number" name="fam_age_1" min="0" /></td>
@@ -625,7 +621,7 @@
             <td><input type="text" name="fam_occ_1" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="2">२</td>
+            <td class="sr-col" data-sr="2">à¥¨</td>
             <td><input type="text" name="fam_name_2" /></td>
             <td><input type="text" name="fam_rel_2" /></td>
             <td><input type="number" name="fam_age_2" min="0" /></td>
@@ -633,7 +629,7 @@
             <td><input type="text" name="fam_occ_2" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="3">३</td>
+            <td class="sr-col" data-sr="3">à¥©</td>
             <td><input type="text" name="fam_name_3" /></td>
             <td><input type="text" name="fam_rel_3" /></td>
             <td><input type="number" name="fam_age_3" min="0" /></td>
@@ -641,7 +637,7 @@
             <td><input type="text" name="fam_occ_3" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="4">४</td>
+            <td class="sr-col" data-sr="4">à¥ª</td>
             <td><input type="text" name="fam_name_4" /></td>
             <td><input type="text" name="fam_rel_4" /></td>
             <td><input type="number" name="fam_age_4" min="0" /></td>
@@ -649,7 +645,7 @@
             <td><input type="text" name="fam_occ_4" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="5">५</td>
+            <td class="sr-col" data-sr="5">à¥«</td>
             <td><input type="text" name="fam_name_5" /></td>
             <td><input type="text" name="fam_rel_5" /></td>
             <td><input type="number" name="fam_age_5" min="0" /></td>
@@ -657,7 +653,7 @@
             <td><input type="text" name="fam_occ_5" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="6">६</td>
+            <td class="sr-col" data-sr="6">à¥¬</td>
             <td><input type="text" name="fam_name_6" /></td>
             <td><input type="text" name="fam_rel_6" /></td>
             <td><input type="number" name="fam_age_6" min="0" /></td>
@@ -665,7 +661,7 @@
             <td><input type="text" name="fam_occ_6" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="7">७</td>
+            <td class="sr-col" data-sr="7">à¥­</td>
             <td><input type="text" name="fam_name_7" /></td>
             <td><input type="text" name="fam_rel_7" /></td>
             <td><input type="number" name="fam_age_7" min="0" /></td>
@@ -673,7 +669,7 @@
             <td><input type="text" name="fam_occ_7" /></td>
           </tr>
           <tr>
-            <td class="sr-col" data-sr="8">८</td>
+            <td class="sr-col" data-sr="8">à¥®</td>
             <td><input type="text" name="fam_name_8" /></td>
             <td><input type="text" name="fam_rel_8" /></td>
             <td><input type="number" name="fam_age_8" min="0" /></td>
@@ -684,81 +680,81 @@
       </table>
     </section>
 
-    <!-- ३. कुटुंबासंबंधी अतिरिक्त माहिती -->
+    <!-- à¥©. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¸à¤‚à¤¬à¤‚à¤§à¥€ à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤®à¤¾à¤¹à¤¿à¤¤à¥€ -->
     <section class="section">
-      <h2 class="section-title" data-i18n="sec3Title">३. कुटुंबासंबंधी अतिरिक्त माहिती</h2>
+      <h2 class="section-title" data-i18n="sec3Title">à¥©. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¸à¤‚à¤¬à¤‚à¤§à¥€ à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤®à¤¾à¤¹à¤¿à¤¤à¥€</h2>
       <div class="grid-2">
         <div class="field wrap-label">
-          <label for="totalMembers" data-i18n="lblTotalMembers">1. कुटुंबातील एकूण सदस्य संख्या :</label>
+          <label for="totalMembers" data-i18n="lblTotalMembers">1. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤à¤•à¥‚à¤£ à¤¸à¤¦à¤¸à¥à¤¯ à¤¸à¤‚à¤–à¥à¤¯à¤¾ :</label>
           <input type="number" id="totalMembers" name="totalMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="workingMembers" data-i18n="lblWorkingMembers">2. कुटुंबातील नोकरी करणारे सदस्य :</label>
+          <label for="workingMembers" data-i18n="lblWorkingMembers">2. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤¨à¥‹à¤•à¤°à¥€ à¤•à¤°à¤£à¤¾à¤°à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :</label>
           <input type="number" id="workingMembers" name="workingMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="govtMembers" data-i18n="lblGovtMembers">3. शासकीय सेवेत असलेले सदस्य :</label>
+          <label for="govtMembers" data-i18n="lblGovtMembers">3. à¤¶à¤¾à¤¸à¤•à¥€à¤¯ à¤¸à¥‡à¤µà¥‡à¤¤ à¤…à¤¸à¤²à¥‡à¤²à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :</label>
           <input type="number" id="govtMembers" name="govtMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="higherEduMembers" data-i18n="lblHigherEduMembers">4. उच्च शिक्षण घेत असलेले सदस्य :</label>
+          <label for="higherEduMembers" data-i18n="lblHigherEduMembers">4. à¤‰à¤šà¥à¤š à¤¶à¤¿à¤•à¥à¤·à¤£ à¤˜à¥‡à¤¤ à¤…à¤¸à¤²à¥‡à¤²à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :</label>
           <input type="number" id="higherEduMembers" name="higherEduMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="officerMembers" data-i18n="lblOfficerMembers">5. शासकीय / खासगी क्षेत्रातील अधिकारी :</label>
+          <label for="officerMembers" data-i18n="lblOfficerMembers">5. à¤¶à¤¾à¤¸à¤•à¥€à¤¯ / à¤–à¤¾à¤¸à¤—à¥€ à¤•à¥à¤·à¥‡à¤¤à¥à¤°à¤¾à¤¤à¥€à¤² à¤…à¤§à¤¿à¤•à¤¾à¤°à¥€ :</label>
           <input type="number" id="officerMembers" name="officerMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="businessMembers" data-i18n="lblBusinessMembers">6. उद्योजक / व्यावसायिक :</label>
+          <label for="businessMembers" data-i18n="lblBusinessMembers">6. à¤‰à¤¦à¥à¤¯à¥‹à¤œà¤• / à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• :</label>
           <input type="number" id="businessMembers" name="businessMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="farmingMembers" data-i18n="lblFarmingMembers">7. शेती करणारे सदस्य :</label>
+          <label for="farmingMembers" data-i18n="lblFarmingMembers">7. à¤¶à¥‡à¤¤à¥€ à¤•à¤°à¤£à¤¾à¤°à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :</label>
           <input type="number" id="farmingMembers" name="farmingMembers" min="0" style="max-width: 90px;" />
         </div>
 
         <div class="field wrap-label">
-          <label for="profMembers" data-i18n="lblProfMembers">8. डॉक्टर / इंजिनिअर / वकील / शिक्षक इत्यादी व्यावसायिक :</label>
+          <label for="profMembers" data-i18n="lblProfMembers">8. à¤¡à¥‰à¤•à¥à¤Ÿà¤° / à¤‡à¤‚à¤œà¤¿à¤¨à¤¿à¤…à¤° / à¤µà¤•à¥€à¤² / à¤¶à¤¿à¤•à¥à¤·à¤• à¤‡à¤¤à¥à¤¯à¤¾à¤¦à¥€ à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• :</label>
           <input type="number" id="profMembers" name="profMembers" min="0" style="max-width: 90px;" />
         </div>
       </div>
     </section>
 
-    <!-- ४. सामाजिक व संस्थात्मक माहिती -->
+    <!-- à¥ª. à¤¸à¤¾à¤®à¤¾à¤œà¤¿à¤• à¤µ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤¤à¥à¤®à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ -->
     <section class="section">
-      <h2 class="section-title" data-i18n="sec4Title">४. सामाजिक व संस्थात्मक माहिती</h2>
+      <h2 class="section-title" data-i18n="sec4Title">à¥ª. à¤¸à¤¾à¤®à¤¾à¤œà¤¿à¤• à¤µ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤¤à¥à¤®à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€</h2>
       <div class="grid-2">
         <div class="field full">
-          <label data-i18n="lblWorkedBefore">1. यापूर्वी कोणत्याही सामाजिक संस्थेत कार्य केले आहे का?</label>
+          <label data-i18n="lblWorkedBefore">1. à¤¯à¤¾à¤ªà¥‚à¤°à¥à¤µà¥€ à¤•à¥‹à¤£à¤¤à¥à¤¯à¤¾à¤¹à¥€ à¤¸à¤¾à¤®à¤¾à¤œà¤¿à¤• à¤¸à¤‚à¤¸à¥à¤¥à¥‡à¤¤ à¤•à¤¾à¤°à¥à¤¯ à¤•à¥‡à¤²à¥‡ à¤†à¤¹à¥‡ à¤•à¤¾?</label>
           <div class="inline-group">
-            <label class="radio-label"><input type="radio" name="workedBefore" value="होय" /> <span data-i18n="optYes">होय</span></label>
-            <label class="radio-label"><input type="radio" name="workedBefore" value="नाही" /> <span data-i18n="optNo">नाही</span></label>
+            <label class="radio-label"><input type="radio" name="workedBefore" value="à¤¹à¥‹à¤¯" /> <span data-i18n="optYes">à¤¹à¥‹à¤¯</span></label>
+            <label class="radio-label"><input type="radio" name="workedBefore" value="à¤¨à¤¾à¤¹à¥€" /> <span data-i18n="optNo">à¤¨à¤¾à¤¹à¥€</span></label>
           </div>
         </div>
 
         <div class="field full">
-          <label for="prevOrgName" data-i18n="lblPrevOrg">2. असल्यास संस्थेचे नाव :</label>
+          <label for="prevOrgName" data-i18n="lblPrevOrg">2. à¤…à¤¸à¤²à¥à¤¯à¤¾à¤¸ à¤¸à¤‚à¤¸à¥à¤¥à¥‡à¤šà¥‡ à¤¨à¤¾à¤µ :</label>
           <input type="text" id="prevOrgName" name="prevOrgName" />
         </div>
 
         <div class="full">
-          <div style="font-weight: 500;" data-i18n="lblContribute">3. समाजासाठी कोणत्या क्षेत्रात योगदान देऊ इच्छिता?</div>
+          <div style="font-weight: 500;" data-i18n="lblContribute">3. à¤¸à¤®à¤¾à¤œà¤¾à¤¸à¤¾à¤ à¥€ à¤•à¥‹à¤£à¤¤à¥à¤¯à¤¾ à¤•à¥à¤·à¥‡à¤¤à¥à¤°à¤¾à¤¤ à¤¯à¥‹à¤—à¤¦à¤¾à¤¨ à¤¦à¥‡à¤Š à¤‡à¤šà¥à¤›à¤¿à¤¤à¤¾?</div>
           <div class="checklist-grid">
-            <label class="check-label"><input type="checkbox" name="contribution" value="शिक्षण व विद्यार्थी मार्गदर्शन" /> <span data-i18n="chkEdu">शिक्षण व विद्यार्थी मार्गदर्शन</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="आरोग्य व वैद्यकीय मदत" /> <span data-i18n="chkHealth">आरोग्य व वैद्यकीय मदत</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="रोजगार व व्यवसाय मार्गदर्शन" /> <span data-i18n="chkEmp">रोजगार व व्यवसाय मार्गदर्शन</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="महिला सक्षमीकरण" /> <span data-i18n="chkWomen">महिला सक्षमीकरण</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="युवक संघटन" /> <span data-i18n="chkYouth">युवक संघटन</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="गरजू व गरीब कुटुंबांना मदत" /> <span data-i18n="chkNeedy">गरजू व गरीब कुटुंबांना मदत</span></label>
-            <label class="check-label"><input type="checkbox" name="contribution" value="विवाह व कौटुंबिक मार्गदर्शन" /> <span data-i18n="chkMarriage">विवाह व कौटुंबिक मार्गदर्शन</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤¶à¤¿à¤•à¥à¤·à¤£ à¤µ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨" /> <span data-i18n="chkEdu">à¤¶à¤¿à¤•à¥à¤·à¤£ à¤µ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤†à¤°à¥‹à¤—à¥à¤¯ à¤µ à¤µà¥ˆà¤¦à¥à¤¯à¤•à¥€à¤¯ à¤®à¤¦à¤¤" /> <span data-i18n="chkHealth">à¤†à¤°à¥‹à¤—à¥à¤¯ à¤µ à¤µà¥ˆà¤¦à¥à¤¯à¤•à¥€à¤¯ à¤®à¤¦à¤¤</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤°à¥‹à¤œà¤—à¤¾à¤° à¤µ à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨" /> <span data-i18n="chkEmp">à¤°à¥‹à¤œà¤—à¤¾à¤° à¤µ à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤®à¤¹à¤¿à¤²à¤¾ à¤¸à¤•à¥à¤·à¤®à¥€à¤•à¤°à¤£" /> <span data-i18n="chkWomen">à¤®à¤¹à¤¿à¤²à¤¾ à¤¸à¤•à¥à¤·à¤®à¥€à¤•à¤°à¤£</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤¯à¥à¤µà¤• à¤¸à¤‚à¤˜à¤Ÿà¤¨" /> <span data-i18n="chkYouth">à¤¯à¥à¤µà¤• à¤¸à¤‚à¤˜à¤Ÿà¤¨</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤—à¤°à¤œà¥‚ à¤µ à¤—à¤°à¥€à¤¬ à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤‚à¤¨à¤¾ à¤®à¤¦à¤¤" /> <span data-i18n="chkNeedy">à¤—à¤°à¤œà¥‚ à¤µ à¤—à¤°à¥€à¤¬ à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤‚à¤¨à¤¾ à¤®à¤¦à¤¤</span></label>
+            <label class="check-label"><input type="checkbox" name="contribution" value="à¤µà¤¿à¤µà¤¾à¤¹ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨" /> <span data-i18n="chkMarriage">à¤µà¤¿à¤µà¤¾à¤¹ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨</span></label>
             <div class="other-check">
-              <label class="check-label"><input type="checkbox" name="contribution" value="इतर" /> <span data-i18n="chkOther">इतर :</span></label>
+              <label class="check-label"><input type="checkbox" name="contribution" value="à¤‡à¤¤à¤°" /> <span data-i18n="chkOther">à¤‡à¤¤à¤° :</span></label>
               <input type="text" name="contributionOther" />
             </div>
           </div>
@@ -766,116 +762,115 @@
       </div>
     </section>
 
-    <!-- ५. आपत्कालीन संपर्क -->
+    <!-- à¥«. à¤†à¤ªà¤¤à¥à¤•à¤¾à¤²à¥€à¤¨ à¤¸à¤‚à¤ªà¤°à¥à¤• -->
     <section class="section">
-      <h2 class="section-title" data-i18n="sec5Title">५. आपत्कालीन संपर्क</h2>
+      <h2 class="section-title" data-i18n="sec5Title">à¥«. à¤†à¤ªà¤¤à¥à¤•à¤¾à¤²à¥€à¤¨ à¤¸à¤‚à¤ªà¤°à¥à¤•</h2>
       <div class="grid-3">
         <div class="field">
-          <label for="emgName" data-i18n="lblEmgName">संपर्क व्यक्तीचे नाव :</label>
+          <label for="emgName" data-i18n="lblEmgName">à¤¸à¤‚à¤ªà¤°à¥à¤• à¤µà¥à¤¯à¤•à¥à¤¤à¥€à¤šà¥‡ à¤¨à¤¾à¤µ :</label>
           <input type="text" id="emgName" name="emgName" />
         </div>
         <div class="field">
-          <label for="emgRelation" data-i18n="lblEmgRel">नाते :</label>
+          <label for="emgRelation" data-i18n="lblEmgRel">à¤¨à¤¾à¤¤à¥‡ :</label>
           <input type="text" id="emgRelation" name="emgRelation" />
         </div>
         <div class="field">
-          <label for="emgMobile" data-i18n="lblEmgMobile">मोबाईल :</label>
+          <label for="emgMobile" data-i18n="lblEmgMobile">à¤®à¥‹à¤¬à¤¾à¤ˆà¤² :</label>
           <input type="tel" id="emgMobile" name="emgMobile" />
         </div>
       </div>
     </section>
 
     <div class="submit-bar">
-      <button type="submit" class="btn btn-primary" id="btnSubmitForm" data-i18n="btnSubmit">अर्ज सबमिट करा (Submit Form)</button>
+      <button type="submit" class="btn btn-primary" id="btnSubmitForm" data-i18n="btnSubmit">à¤…à¤°à¥à¤œ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¤¾ (Submit Form)</button>
       <div id="submitStatus" class="submit-status" aria-live="polite"></div>
     </div>
 
     <footer class="form-footer">
-      <p class="footer-org" data-i18n="footerOrg">वंजारी समाज सेवा मंडळ, जालना</p>
-      <p class="footer-motto" data-i18n="footerMotto">ध्येय : समाजाचे संघटन, शिक्षण, प्रबोधन आणि सर्वांगीण विकास.</p>
+      <p class="footer-org" data-i18n="footerOrg">à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾</p>
+      <p class="footer-motto" data-i18n="footerMotto">à¤§à¥à¤¯à¥‡à¤¯ : à¤¸à¤®à¤¾à¤œà¤¾à¤šà¥‡ à¤¸à¤‚à¤˜à¤Ÿà¤¨, à¤¶à¤¿à¤•à¥à¤·à¤£, à¤ªà¥à¤°à¤¬à¥‹à¤§à¤¨ à¤†à¤£à¤¿ à¤¸à¤°à¥à¤µà¤¾à¤‚à¤—à¥€à¤£ à¤µà¤¿à¤•à¤¾à¤¸.</p>
     </footer>
   </form>
 
   <script>
     const TRANSLATIONS = {
       mr: {
-        pageTitle: "वंजारी समाज सेवा मंडळ, जालना - सभासद नोंदणी व कौटुंबिक माहिती अर्ज",
-        btnReset: "अर्ज रिकामा करा (Reset)",
-        btnPrint: "प्रिंट करा / PDF सेव्ह करा",
-        orgTitle: "वंजारी समाज सेवा मंडळ, जालना",
-        formSubtitle: "सभासद नोंदणी व कौटुंबिक माहिती अर्ज",
-        regNoLabel: "सभासद नोंदणी क्रमांक :",
-        sec1Title: "१. अर्जदाराची वैयक्तिक माहिती",
-        lblFullName: "1. संपूर्ण नाव :",
-        lblFatherHusband: "2. वडिलांचे / पतीचे नाव :",
-        lblDob: "3. जन्मतारीख :",
-        lblAge: "4. वय :",
-        lblGender: "5. लिंग :",
-        genderMale: "पुरुष",
-        genderFemale: "महिला",
-        genderOther: "इतर",
-        lblBloodGroup: "6. रक्तगट :",
-        optSelect: "-- निवडा --",
-        lblMobile: "7. मोबाईल क्रमांक :",
-        lblWhatsapp: "8. व्हॉट्सॲप क्रमांक :",
-        lblEmail: "9. ई-मेल (असल्यास) :",
-        lblAddress: "10. सध्याचा संपूर्ण पत्ता :",
-        lblTaluka: "11. तालुका :",
-        lblDistrict: "जिल्हा :",
-        defaultDistrict: "जालना",
-        lblVillage: "12. मूळ गाव :",
-        optTalukaPlaceholder: "-- तालुका निवडा --",
-        optVillagePlaceholder: "-- गाव निवडा --",
-        optVillageSelectTalukaFirst: "-- प्रथम तालुका निवडा --",
-        optOther: "इतर (स्वतः लिहा)",
-        phTalukaOther: "इतर तालुका लिहा",
-        phVillageOther: "इतर गाव लिहा",
-        lblEducation: "13. शैक्षणिक पात्रता :",
-        lblOccupation: "14. व्यवसाय / नोकरी :",
-        lblWorkplace: "15. व्यवसायाचे ठिकाण :",
-        sec2Title: "२. कौटुंबिक माहिती",
-        sec2Note: "कुटुंबातील सर्व सदस्यांची माहिती खालीलप्रमाणे भरावी.",
-        thSrNo: "अ.क्र.",
-        thFamName: "सदस्याचे संपूर्ण नाव",
-        thRelation: "नाते",
-        thAge: "वय",
-        thEducation: "शिक्षण",
-        thOccupation: "व्यवसाय",
-        sec3Title: "३. कुटुंबासंबंधी अतिरिक्त माहिती",
-        lblTotalMembers: "1. कुटुंबातील एकूण सदस्य संख्या :",
-        lblWorkingMembers: "2. कुटुंबातील नोकरी करणारे सदस्य :",
-        lblGovtMembers: "3. शासकीय सेवेत असलेले सदस्य :",
-        lblHigherEduMembers: "4. उच्च शिक्षण घेत असलेले सदस्य :",
-        lblOfficerMembers: "5. शासकीय / खासगी क्षेत्रातील अधिकारी :",
-        lblBusinessMembers: "6. उद्योजक / व्यावसायिक :",
-        lblFarmingMembers: "7. शेती करणारे सदस्य :",
-        lblProfMembers: "8. डॉक्टर / इंजिनिअर / वकील / शिक्षक इत्यादी व्यावसायिक :",
-        sec4Title: "४. सामाजिक व संस्थात्मक माहिती",
-        lblWorkedBefore: "1. यापूर्वी कोणत्याही सामाजिक संस्थेत कार्य केले आहे का?",
-        optYes: "होय",
-        optNo: "नाही",
-        lblPrevOrg: "2. असल्यास संस्थेचे नाव :",
-        lblContribute: "3. समाजासाठी कोणत्या क्षेत्रात योगदान देऊ इच्छिता?",
-        chkEdu: "शिक्षण व विद्यार्थी मार्गदर्शन",
-        chkHealth: "आरोग्य व वैद्यकीय मदत",
-        chkEmp: "रोजगार व व्यवसाय मार्गदर्शन",
-        chkWomen: "महिला सक्षमीकरण",
-        chkYouth: "युवक संघटन",
-        chkNeedy: "गरजू व गरीब कुटुंबांना मदत",
-        chkMarriage: "विवाह व कौटुंबिक मार्गदर्शन",
-        chkOther: "इतर :",
-        sec5Title: "५. आपत्कालीन संपर्क",
-        lblEmgName: "संपर्क व्यक्तीचे नाव :",
-        lblEmgRel: "नाते :",
-        lblEmgMobile: "मोबाईल :",
-        btnSubmit: "अर्ज सबमिट करा (Submit Form)",
-        msgSubmitting: "माहिती पाठवली जात आहे...",
-        msgSubmitSuccess: "अर्ज यशस्वीरित्या सबमिट झाला आहे! धन्यवाद.",
-        msgSubmitNotConfigured: "Google Apps Script Web App URL सेट केलेली नाही. कृपया google-apps-script.gs डिप्लॉय करून URL पेस्ट करा.",
-        msgSubmitError: "अर्ज पाठवताना त्रुटी आली. कृपया पुन्हा प्रयत्न करा.",
-        footerOrg: "वंजारी समाज सेवा मंडळ, जालना",
-        footerMotto: "ध्येय : समाजाचे संघटन, शिक्षण, प्रबोधन आणि सर्वांगीण विकास.",
-        phDate: "दि. / म. / वर्ष"
+        pageTitle: "à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾ - à¤¸à¤­à¤¾à¤¸à¤¦ à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤…à¤°à¥à¤œ",
+        btnReset: "à¤…à¤°à¥à¤œ à¤°à¤¿à¤•à¤¾à¤®à¤¾ à¤•à¤°à¤¾ (Reset)",
+        btnPrint: "à¤ªà¥à¤°à¤¿à¤‚à¤Ÿ à¤•à¤°à¤¾ / PDF à¤¸à¥‡à¤µà¥à¤¹ à¤•à¤°à¤¾",
+        orgTitle: "à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾",
+        formSubtitle: "à¤¸à¤­à¤¾à¤¸à¤¦ à¤¨à¥‹à¤‚à¤¦à¤£à¥€ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤…à¤°à¥à¤œ",
+        sec1Title: "à¥§. à¤…à¤°à¥à¤œà¤¦à¤¾à¤°à¤¾à¤šà¥€ à¤µà¥ˆà¤¯à¤•à¥à¤¤à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€",
+        lblFullName: "1. à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤¨à¤¾à¤µ :",
+        lblFatherHusband: "2. à¤µà¤¡à¤¿à¤²à¤¾à¤‚à¤šà¥‡ / à¤ªà¤¤à¥€à¤šà¥‡ à¤¨à¤¾à¤µ :",
+        lblDob: "3. à¤œà¤¨à¥à¤®à¤¤à¤¾à¤°à¥€à¤– :",
+        lblAge: "4. à¤µà¤¯ :",
+        lblGender: "5. à¤²à¤¿à¤‚à¤— :",
+        genderMale: "à¤ªà¥à¤°à¥à¤·",
+        genderFemale: "à¤®à¤¹à¤¿à¤²à¤¾",
+        genderOther: "à¤‡à¤¤à¤°",
+        lblBloodGroup: "6. à¤°à¤•à¥à¤¤à¤—à¤Ÿ :",
+        optSelect: "-- à¤¨à¤¿à¤µà¤¡à¤¾ --",
+        lblMobile: "7. à¤®à¥‹à¤¬à¤¾à¤ˆà¤² à¤•à¥à¤°à¤®à¤¾à¤‚à¤• :",
+        lblWhatsapp: "8. à¤µà¥à¤¹à¥‰à¤Ÿà¥à¤¸à¥²à¤ª à¤•à¥à¤°à¤®à¤¾à¤‚à¤• :",
+        lblEmail: "9. à¤ˆ-à¤®à¥‡à¤² (à¤…à¤¸à¤²à¥à¤¯à¤¾à¤¸) :",
+        lblAddress: "10. à¤¸à¤§à¥à¤¯à¤¾à¤šà¤¾ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤ªà¤¤à¥à¤¤à¤¾ :",
+        lblTaluka: "11. à¤¤à¤¾à¤²à¥à¤•à¤¾ :",
+        lblDistrict: "à¤œà¤¿à¤²à¥à¤¹à¤¾ :",
+        defaultDistrict: "à¤œà¤¾à¤²à¤¨à¤¾",
+        lblVillage: "12. à¤®à¥‚à¤³ à¤—à¤¾à¤µ :",
+        optTalukaPlaceholder: "-- à¤¤à¤¾à¤²à¥à¤•à¤¾ à¤¨à¤¿à¤µà¤¡à¤¾ --",
+        optVillagePlaceholder: "-- à¤—à¤¾à¤µ à¤¨à¤¿à¤µà¤¡à¤¾ --",
+        optVillageSelectTalukaFirst: "-- à¤ªà¥à¤°à¤¥à¤® à¤¤à¤¾à¤²à¥à¤•à¤¾ à¤¨à¤¿à¤µà¤¡à¤¾ --",
+        optOther: "à¤‡à¤¤à¤° (à¤¸à¥à¤µà¤¤à¤ƒ à¤²à¤¿à¤¹à¤¾)",
+        phTalukaOther: "à¤‡à¤¤à¤° à¤¤à¤¾à¤²à¥à¤•à¤¾ à¤²à¤¿à¤¹à¤¾",
+        phVillageOther: "à¤‡à¤¤à¤° à¤—à¤¾à¤µ à¤²à¤¿à¤¹à¤¾",
+        lblEducation: "13. à¤¶à¥ˆà¤•à¥à¤·à¤£à¤¿à¤• à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ :",
+        lblOccupation: "14. à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ / à¤¨à¥‹à¤•à¤°à¥€ :",
+        lblWorkplace: "15. à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯à¤¾à¤šà¥‡ à¤ à¤¿à¤•à¤¾à¤£ :",
+        sec2Title: "à¥¨. à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€",
+        sec2Note: "à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤¸à¤°à¥à¤µ à¤¸à¤¦à¤¸à¥à¤¯à¤¾à¤‚à¤šà¥€ à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤–à¤¾à¤²à¥€à¤²à¤ªà¥à¤°à¤®à¤¾à¤£à¥‡ à¤­à¤°à¤¾à¤µà¥€.",
+        thSrNo: "à¤….à¤•à¥à¤°.",
+        thFamName: "à¤¸à¤¦à¤¸à¥à¤¯à¤¾à¤šà¥‡ à¤¸à¤‚à¤ªà¥‚à¤°à¥à¤£ à¤¨à¤¾à¤µ",
+        thRelation: "à¤¨à¤¾à¤¤à¥‡",
+        thAge: "à¤µà¤¯",
+        thEducation: "à¤¶à¤¿à¤•à¥à¤·à¤£",
+        thOccupation: "à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯",
+        sec3Title: "à¥©. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¸à¤‚à¤¬à¤‚à¤§à¥€ à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤®à¤¾à¤¹à¤¿à¤¤à¥€",
+        lblTotalMembers: "1. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤à¤•à¥‚à¤£ à¤¸à¤¦à¤¸à¥à¤¯ à¤¸à¤‚à¤–à¥à¤¯à¤¾ :",
+        lblWorkingMembers: "2. à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤¤à¥€à¤² à¤¨à¥‹à¤•à¤°à¥€ à¤•à¤°à¤£à¤¾à¤°à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :",
+        lblGovtMembers: "3. à¤¶à¤¾à¤¸à¤•à¥€à¤¯ à¤¸à¥‡à¤µà¥‡à¤¤ à¤…à¤¸à¤²à¥‡à¤²à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :",
+        lblHigherEduMembers: "4. à¤‰à¤šà¥à¤š à¤¶à¤¿à¤•à¥à¤·à¤£ à¤˜à¥‡à¤¤ à¤…à¤¸à¤²à¥‡à¤²à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :",
+        lblOfficerMembers: "5. à¤¶à¤¾à¤¸à¤•à¥€à¤¯ / à¤–à¤¾à¤¸à¤—à¥€ à¤•à¥à¤·à¥‡à¤¤à¥à¤°à¤¾à¤¤à¥€à¤² à¤…à¤§à¤¿à¤•à¤¾à¤°à¥€ :",
+        lblBusinessMembers: "6. à¤‰à¤¦à¥à¤¯à¥‹à¤œà¤• / à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• :",
+        lblFarmingMembers: "7. à¤¶à¥‡à¤¤à¥€ à¤•à¤°à¤£à¤¾à¤°à¥‡ à¤¸à¤¦à¤¸à¥à¤¯ :",
+        lblProfMembers: "8. à¤¡à¥‰à¤•à¥à¤Ÿà¤° / à¤‡à¤‚à¤œà¤¿à¤¨à¤¿à¤…à¤° / à¤µà¤•à¥€à¤² / à¤¶à¤¿à¤•à¥à¤·à¤• à¤‡à¤¤à¥à¤¯à¤¾à¤¦à¥€ à¤µà¥à¤¯à¤¾à¤µà¤¸à¤¾à¤¯à¤¿à¤• :",
+        sec4Title: "à¥ª. à¤¸à¤¾à¤®à¤¾à¤œà¤¿à¤• à¤µ à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤¤à¥à¤®à¤• à¤®à¤¾à¤¹à¤¿à¤¤à¥€",
+        lblWorkedBefore: "1. à¤¯à¤¾à¤ªà¥‚à¤°à¥à¤µà¥€ à¤•à¥‹à¤£à¤¤à¥à¤¯à¤¾à¤¹à¥€ à¤¸à¤¾à¤®à¤¾à¤œà¤¿à¤• à¤¸à¤‚à¤¸à¥à¤¥à¥‡à¤¤ à¤•à¤¾à¤°à¥à¤¯ à¤•à¥‡à¤²à¥‡ à¤†à¤¹à¥‡ à¤•à¤¾?",
+        optYes: "à¤¹à¥‹à¤¯",
+        optNo: "à¤¨à¤¾à¤¹à¥€",
+        lblPrevOrg: "2. à¤…à¤¸à¤²à¥à¤¯à¤¾à¤¸ à¤¸à¤‚à¤¸à¥à¤¥à¥‡à¤šà¥‡ à¤¨à¤¾à¤µ :",
+        lblContribute: "3. à¤¸à¤®à¤¾à¤œà¤¾à¤¸à¤¾à¤ à¥€ à¤•à¥‹à¤£à¤¤à¥à¤¯à¤¾ à¤•à¥à¤·à¥‡à¤¤à¥à¤°à¤¾à¤¤ à¤¯à¥‹à¤—à¤¦à¤¾à¤¨ à¤¦à¥‡à¤Š à¤‡à¤šà¥à¤›à¤¿à¤¤à¤¾?",
+        chkEdu: "à¤¶à¤¿à¤•à¥à¤·à¤£ à¤µ à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨",
+        chkHealth: "à¤†à¤°à¥‹à¤—à¥à¤¯ à¤µ à¤µà¥ˆà¤¦à¥à¤¯à¤•à¥€à¤¯ à¤®à¤¦à¤¤",
+        chkEmp: "à¤°à¥‹à¤œà¤—à¤¾à¤° à¤µ à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨",
+        chkWomen: "à¤®à¤¹à¤¿à¤²à¤¾ à¤¸à¤•à¥à¤·à¤®à¥€à¤•à¤°à¤£",
+        chkYouth: "à¤¯à¥à¤µà¤• à¤¸à¤‚à¤˜à¤Ÿà¤¨",
+        chkNeedy: "à¤—à¤°à¤œà¥‚ à¤µ à¤—à¤°à¥€à¤¬ à¤•à¥à¤Ÿà¥à¤‚à¤¬à¤¾à¤‚à¤¨à¤¾ à¤®à¤¦à¤¤",
+        chkMarriage: "à¤µà¤¿à¤µà¤¾à¤¹ à¤µ à¤•à¥Œà¤Ÿà¥à¤‚à¤¬à¤¿à¤• à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨",
+        chkOther: "à¤‡à¤¤à¤° :",
+        sec5Title: "à¥«. à¤†à¤ªà¤¤à¥à¤•à¤¾à¤²à¥€à¤¨ à¤¸à¤‚à¤ªà¤°à¥à¤•",
+        lblEmgName: "à¤¸à¤‚à¤ªà¤°à¥à¤• à¤µà¥à¤¯à¤•à¥à¤¤à¥€à¤šà¥‡ à¤¨à¤¾à¤µ :",
+        lblEmgRel: "à¤¨à¤¾à¤¤à¥‡ :",
+        lblEmgMobile: "à¤®à¥‹à¤¬à¤¾à¤ˆà¤² :",
+        btnSubmit: "à¤…à¤°à¥à¤œ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤•à¤°à¤¾ (Submit Form)",
+        msgSubmitting: "à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤ªà¤¾à¤ à¤µà¤²à¥€ à¤œà¤¾à¤¤ à¤†à¤¹à¥‡...",
+        msgSubmitSuccess: "à¤…à¤°à¥à¤œ à¤¯à¤¶à¤¸à¥à¤µà¥€à¤°à¤¿à¤¤à¥à¤¯à¤¾ à¤¸à¤¬à¤®à¤¿à¤Ÿ à¤à¤¾à¤²à¤¾ à¤†à¤¹à¥‡! à¤§à¤¨à¥à¤¯à¤µà¤¾à¤¦.",
+        msgSubmitNotConfigured: "Google Apps Script Web App URL à¤¸à¥‡à¤Ÿ à¤•à¥‡à¤²à¥‡à¤²à¥€ à¤¨à¤¾à¤¹à¥€. à¤•à¥ƒà¤ªà¤¯à¤¾ google-apps-script.gs à¤¡à¤¿à¤ªà¥à¤²à¥‰à¤¯ à¤•à¤°à¥‚à¤¨ URL à¤ªà¥‡à¤¸à¥à¤Ÿ à¤•à¤°à¤¾.",
+        msgSubmitError: "à¤…à¤°à¥à¤œ à¤ªà¤¾à¤ à¤µà¤¤à¤¾à¤¨à¤¾ à¤¤à¥à¤°à¥à¤Ÿà¥€ à¤†à¤²à¥€. à¤•à¥ƒà¤ªà¤¯à¤¾ à¤ªà¥à¤¨à¥à¤¹à¤¾ à¤ªà¥à¤°à¤¯à¤¤à¥à¤¨ à¤•à¤°à¤¾.",
+        footerOrg: "à¤µà¤‚à¤œà¤¾à¤°à¥€ à¤¸à¤®à¤¾à¤œ à¤¸à¥‡à¤µà¤¾ à¤®à¤‚à¤¡à¤³, à¤œà¤¾à¤²à¤¨à¤¾",
+        footerMotto: "à¤§à¥à¤¯à¥‡à¤¯ : à¤¸à¤®à¤¾à¤œà¤¾à¤šà¥‡ à¤¸à¤‚à¤˜à¤Ÿà¤¨, à¤¶à¤¿à¤•à¥à¤·à¤£, à¤ªà¥à¤°à¤¬à¥‹à¤§à¤¨ à¤†à¤£à¤¿ à¤¸à¤°à¥à¤µà¤¾à¤‚à¤—à¥€à¤£ à¤µà¤¿à¤•à¤¾à¤¸.",
+        phDate: "à¤¦à¤¿. / à¤®. / à¤µà¤°à¥à¤·"
       },
       en: {
         pageTitle: "Vanjari Samaj Seva Mandal, Jalna - Membership Registration & Family Information Form",
@@ -883,7 +878,6 @@
         btnPrint: "Print / Save as PDF",
         orgTitle: "Vanjari Samaj Seva Mandal, Jalna",
         formSubtitle: "Membership Registration & Family Information Form",
-        regNoLabel: "Membership Reg. No. :",
         sec1Title: "1. Applicant Personal Information",
         lblFullName: "1. Full Name :",
         lblFatherHusband: "2. Father's / Husband's Name :",
@@ -960,221 +954,221 @@
 
     const TALUKA_DATA = {
       Jalna: {
-        mr: "जालना",
+        mr: "à¤œà¤¾à¤²à¤¨à¤¾",
         en: "Jalna",
         villages: [
-          { mr: "अहंकार देऊळगाव", en: "Ahankar Deulgaon" },
-          { mr: "अंतरवाला", en: "Antarwala" },
-          { mr: "भिलपुरी", en: "Bhilpuri" },
-          { mr: "चिंचोली", en: "Chincholi" },
-          { mr: "दहिफळ", en: "Dahiphal" },
-          { mr: "डोंगरगाव", en: "Dongargaon" },
-          { mr: "गोलापांग्री", en: "Golapangri" },
-          { mr: "हस्ते पिंप्री", en: "Haste Pipri" },
-          { mr: "जालना", en: "Jalna" },
-          { mr: "जामवाडी", en: "Jamwadi" },
-          { mr: "कडवंची", en: "Kadwanchi" },
-          { mr: "कर्जत", en: "Karjat" },
-          { mr: "खरपुडी", en: "Kharpudi" },
-          { mr: "कुंभेफळ", en: "Kumbhephal" },
-          { mr: "मानेगाव", en: "Manegaon" },
-          { mr: "मावसगाव", en: "Mawasgaon" },
-          { mr: "नागेवाडी", en: "Nagewadi" },
-          { mr: "नंदापूर", en: "Nandapur" },
-          { mr: "नेर", en: "Ner" },
-          { mr: "निलज", en: "Nilaj" },
-          { mr: "पिरपिंपळगाव", en: "Pirpimpalgaon" },
-          { mr: "रामनगर", en: "Ramnagar" },
-          { mr: "रेवगाव", en: "Revgaon" },
-          { mr: "रोहनवाडी", en: "Rohanwadi" },
-          { mr: "सारवाडी", en: "Sarwadi" },
-          { mr: "सेवली", en: "Sevali" },
-          { mr: "शेलगाव", en: "Shelgaon" },
-          { mr: "सिंदखेड", en: "Sindkhed" },
-          { mr: "तांदुळवाडी", en: "Tandulwadi" },
-          { mr: "विरेगाव", en: "Viregaon" },
-          { mr: "वाघ्रुळ", en: "Waghrul" }
+          { mr: "à¤…à¤¹à¤‚à¤•à¤¾à¤° à¤¦à¥‡à¤Šà¤³à¤—à¤¾à¤µ", en: "Ahankar Deulgaon" },
+          { mr: "à¤…à¤‚à¤¤à¤°à¤µà¤¾à¤²à¤¾", en: "Antarwala" },
+          { mr: "à¤­à¤¿à¤²à¤ªà¥à¤°à¥€", en: "Bhilpuri" },
+          { mr: "à¤šà¤¿à¤‚à¤šà¥‹à¤²à¥€", en: "Chincholi" },
+          { mr: "à¤¦à¤¹à¤¿à¤«à¤³", en: "Dahiphal" },
+          { mr: "à¤¡à¥‹à¤‚à¤—à¤°à¤—à¤¾à¤µ", en: "Dongargaon" },
+          { mr: "à¤—à¥‹à¤²à¤¾à¤ªà¤¾à¤‚à¤—à¥à¤°à¥€", en: "Golapangri" },
+          { mr: "à¤¹à¤¸à¥à¤¤à¥‡ à¤ªà¤¿à¤‚à¤ªà¥à¤°à¥€", en: "Haste Pipri" },
+          { mr: "à¤œà¤¾à¤²à¤¨à¤¾", en: "Jalna" },
+          { mr: "à¤œà¤¾à¤®à¤µà¤¾à¤¡à¥€", en: "Jamwadi" },
+          { mr: "à¤•à¤¡à¤µà¤‚à¤šà¥€", en: "Kadwanchi" },
+          { mr: "à¤•à¤°à¥à¤œà¤¤", en: "Karjat" },
+          { mr: "à¤–à¤°à¤ªà¥à¤¡à¥€", en: "Kharpudi" },
+          { mr: "à¤•à¥à¤‚à¤­à¥‡à¤«à¤³", en: "Kumbhephal" },
+          { mr: "à¤®à¤¾à¤¨à¥‡à¤—à¤¾à¤µ", en: "Manegaon" },
+          { mr: "à¤®à¤¾à¤µà¤¸à¤—à¤¾à¤µ", en: "Mawasgaon" },
+          { mr: "à¤¨à¤¾à¤—à¥‡à¤µà¤¾à¤¡à¥€", en: "Nagewadi" },
+          { mr: "à¤¨à¤‚à¤¦à¤¾à¤ªà¥‚à¤°", en: "Nandapur" },
+          { mr: "à¤¨à¥‡à¤°", en: "Ner" },
+          { mr: "à¤¨à¤¿à¤²à¤œ", en: "Nilaj" },
+          { mr: "à¤ªà¤¿à¤°à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ", en: "Pirpimpalgaon" },
+          { mr: "à¤°à¤¾à¤®à¤¨à¤—à¤°", en: "Ramnagar" },
+          { mr: "à¤°à¥‡à¤µà¤—à¤¾à¤µ", en: "Revgaon" },
+          { mr: "à¤°à¥‹à¤¹à¤¨à¤µà¤¾à¤¡à¥€", en: "Rohanwadi" },
+          { mr: "à¤¸à¤¾à¤°à¤µà¤¾à¤¡à¥€", en: "Sarwadi" },
+          { mr: "à¤¸à¥‡à¤µà¤²à¥€", en: "Sevali" },
+          { mr: "à¤¶à¥‡à¤²à¤—à¤¾à¤µ", en: "Shelgaon" },
+          { mr: "à¤¸à¤¿à¤‚à¤¦à¤–à¥‡à¤¡", en: "Sindkhed" },
+          { mr: "à¤¤à¤¾à¤‚à¤¦à¥à¤³à¤µà¤¾à¤¡à¥€", en: "Tandulwadi" },
+          { mr: "à¤µà¤¿à¤°à¥‡à¤—à¤¾à¤µ", en: "Viregaon" },
+          { mr: "à¤µà¤¾à¤˜à¥à¤°à¥à¤³", en: "Waghrul" }
         ]
       },
       Ambad: {
-        mr: "अंबड",
+        mr: "à¤…à¤‚à¤¬à¤¡",
         en: "Ambad",
         villages: [
-          { mr: "आलमगाव", en: "Alamgaon" },
-          { mr: "अंबड", en: "Ambad" },
-          { mr: "अंतरवाली सराटी", en: "Antarwali Sarati" },
-          { mr: "भालगाव", en: "Bhalgaon" },
-          { mr: "चिंचखेड", en: "Chinchkhed" },
-          { mr: "दहिपुरी", en: "Dahipuri" },
-          { mr: "धनगर पिंप्री", en: "Dhangar Pimpri" },
-          { mr: "दुधपुरी", en: "Dudhpuri" },
-          { mr: "घुंगर्डे हादगाव", en: "Ghungarde Hadgaon" },
-          { mr: "गोंदी", en: "Gondi" },
-          { mr: "हस्त पोखरी", en: "Hast Pokhari" },
-          { mr: "जामखेड", en: "Jamkhed" },
-          { mr: "कौडगाव", en: "Kaudgaon" },
-          { mr: "लसुरा", en: "Lasura" },
-          { mr: "मठपिंपळगाव", en: "Mathpimpalgaon" },
-          { mr: "पाचोड", en: "Pachod" },
-          { mr: "पारनेर", en: "Parner" },
-          { mr: "पाथरवाला", en: "Patharwala" },
-          { mr: "रोहिलागड", en: "Rohilagad" },
-          { mr: "शहागड", en: "Shahagad" },
-          { mr: "सुखापुरी", en: "Sukhapuri" },
-          { mr: "वडीगोद्री", en: "Vadigodri" }
+          { mr: "à¤†à¤²à¤®à¤—à¤¾à¤µ", en: "Alamgaon" },
+          { mr: "à¤…à¤‚à¤¬à¤¡", en: "Ambad" },
+          { mr: "à¤…à¤‚à¤¤à¤°à¤µà¤¾à¤²à¥€ à¤¸à¤°à¤¾à¤Ÿà¥€", en: "Antarwali Sarati" },
+          { mr: "à¤­à¤¾à¤²à¤—à¤¾à¤µ", en: "Bhalgaon" },
+          { mr: "à¤šà¤¿à¤‚à¤šà¤–à¥‡à¤¡", en: "Chinchkhed" },
+          { mr: "à¤¦à¤¹à¤¿à¤ªà¥à¤°à¥€", en: "Dahipuri" },
+          { mr: "à¤§à¤¨à¤—à¤° à¤ªà¤¿à¤‚à¤ªà¥à¤°à¥€", en: "Dhangar Pimpri" },
+          { mr: "à¤¦à¥à¤§à¤ªà¥à¤°à¥€", en: "Dudhpuri" },
+          { mr: "à¤˜à¥à¤‚à¤—à¤°à¥à¤¡à¥‡ à¤¹à¤¾à¤¦à¤—à¤¾à¤µ", en: "Ghungarde Hadgaon" },
+          { mr: "à¤—à¥‹à¤‚à¤¦à¥€", en: "Gondi" },
+          { mr: "à¤¹à¤¸à¥à¤¤ à¤ªà¥‹à¤–à¤°à¥€", en: "Hast Pokhari" },
+          { mr: "à¤œà¤¾à¤®à¤–à¥‡à¤¡", en: "Jamkhed" },
+          { mr: "à¤•à¥Œà¤¡à¤—à¤¾à¤µ", en: "Kaudgaon" },
+          { mr: "à¤²à¤¸à¥à¤°à¤¾", en: "Lasura" },
+          { mr: "à¤®à¤ à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ", en: "Mathpimpalgaon" },
+          { mr: "à¤ªà¤¾à¤šà¥‹à¤¡", en: "Pachod" },
+          { mr: "à¤ªà¤¾à¤°à¤¨à¥‡à¤°", en: "Parner" },
+          { mr: "à¤ªà¤¾à¤¥à¤°à¤µà¤¾à¤²à¤¾", en: "Patharwala" },
+          { mr: "à¤°à¥‹à¤¹à¤¿à¤²à¤¾à¤—à¤¡", en: "Rohilagad" },
+          { mr: "à¤¶à¤¹à¤¾à¤—à¤¡", en: "Shahagad" },
+          { mr: "à¤¸à¥à¤–à¤¾à¤ªà¥à¤°à¥€", en: "Sukhapuri" },
+          { mr: "à¤µà¤¡à¥€à¤—à¥‹à¤¦à¥à¤°à¥€", en: "Vadigodri" }
         ]
       },
       Bhokardan: {
-        mr: "भोकरदन",
+        mr: "à¤­à¥‹à¤•à¤°à¤¦à¤¨",
         en: "Bhokardan",
         villages: [
-          { mr: "अन्वा", en: "Anwa" },
-          { mr: "बनोटी", en: "Banoti" },
-          { mr: "भोकरदन", en: "Bhokardan" },
-          { mr: "चंदई", en: "Chandai" },
-          { mr: "दानापूर", en: "Danapur" },
-          { mr: "गणेशपुरी", en: "Ganeshpuri" },
-          { mr: "हसनाबाद", en: "Hasnabad" },
-          { mr: "जावखेडा", en: "Javkheda" },
-          { mr: "केदारखेडा", en: "Kedarkheda" },
-          { mr: "कोठा", en: "Kotha" },
-          { mr: "लोणगाव", en: "Longaon" },
-          { mr: "मालखेडा", en: "Malkheda" },
-          { mr: "नाळणी", en: "Nalni" },
-          { mr: "पळसखेडा", en: "Palaskheda" },
-          { mr: "पारध", en: "Paradh" },
-          { mr: "पिंपळगाव जालंधर", en: "Pimpalgaon Jalandhar" },
-          { mr: "पिंपळगाव रेणुकाई", en: "Pimpalgaon Renukai" },
-          { mr: "राजूर", en: "Rajur" },
-          { mr: "सिपोरा", en: "Sipora" },
-          { mr: "तडळी", en: "Tadali" },
-          { mr: "वसडी", en: "Vasadi" },
-          { mr: "वालसावंगी", en: "Walsawangi" }
+          { mr: "à¤…à¤¨à¥à¤µà¤¾", en: "Anwa" },
+          { mr: "à¤¬à¤¨à¥‹à¤Ÿà¥€", en: "Banoti" },
+          { mr: "à¤­à¥‹à¤•à¤°à¤¦à¤¨", en: "Bhokardan" },
+          { mr: "à¤šà¤‚à¤¦à¤ˆ", en: "Chandai" },
+          { mr: "à¤¦à¤¾à¤¨à¤¾à¤ªà¥‚à¤°", en: "Danapur" },
+          { mr: "à¤—à¤£à¥‡à¤¶à¤ªà¥à¤°à¥€", en: "Ganeshpuri" },
+          { mr: "à¤¹à¤¸à¤¨à¤¾à¤¬à¤¾à¤¦", en: "Hasnabad" },
+          { mr: "à¤œà¤¾à¤µà¤–à¥‡à¤¡à¤¾", en: "Javkheda" },
+          { mr: "à¤•à¥‡à¤¦à¤¾à¤°à¤–à¥‡à¤¡à¤¾", en: "Kedarkheda" },
+          { mr: "à¤•à¥‹à¤ à¤¾", en: "Kotha" },
+          { mr: "à¤²à¥‹à¤£à¤—à¤¾à¤µ", en: "Longaon" },
+          { mr: "à¤®à¤¾à¤²à¤–à¥‡à¤¡à¤¾", en: "Malkheda" },
+          { mr: "à¤¨à¤¾à¤³à¤£à¥€", en: "Nalni" },
+          { mr: "à¤ªà¤³à¤¸à¤–à¥‡à¤¡à¤¾", en: "Palaskheda" },
+          { mr: "à¤ªà¤¾à¤°à¤§", en: "Paradh" },
+          { mr: "à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ à¤œà¤¾à¤²à¤‚à¤§à¤°", en: "Pimpalgaon Jalandhar" },
+          { mr: "à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ à¤°à¥‡à¤£à¥à¤•à¤¾à¤ˆ", en: "Pimpalgaon Renukai" },
+          { mr: "à¤°à¤¾à¤œà¥‚à¤°", en: "Rajur" },
+          { mr: "à¤¸à¤¿à¤ªà¥‹à¤°à¤¾", en: "Sipora" },
+          { mr: "à¤¤à¤¡à¤³à¥€", en: "Tadali" },
+          { mr: "à¤µà¤¸à¤¡à¥€", en: "Vasadi" },
+          { mr: "à¤µà¤¾à¤²à¤¸à¤¾à¤µà¤‚à¤—à¥€", en: "Walsawangi" }
         ]
       },
       Badnapur: {
-        mr: "बदनापूर",
+        mr: "à¤¬à¤¦à¤¨à¤¾à¤ªà¥‚à¤°",
         en: "Badnapur",
         villages: [
-          { mr: "आष्टी", en: "Ashti" },
-          { mr: "बदनापूर", en: "Badnapur" },
-          { mr: "दाभाडी", en: "Dabhadi" },
-          { mr: "देवगाव", en: "Deogaon" },
-          { mr: "डोंगरगाव", en: "Dhongargaon" },
-          { mr: "धोत्रे", en: "Dhotre" },
-          { mr: "गेवराई बाजार", en: "Gevrai Bazar" },
-          { mr: "जवसगाव", en: "Jawasgaon" },
-          { mr: "कंदारी", en: "Kandari" },
-          { mr: "कासारवाडी", en: "Kasarwadi" },
-          { mr: "खडगाव", en: "Khadgaon" },
-          { mr: "कोळगव्हाण", en: "Kolgavhan" },
-          { mr: "कुंभारवाडी", en: "Kumbharwadi" },
-          { mr: "मालेगाव", en: "Malegaon" },
-          { mr: "नागापूर", en: "Nagapur" },
-          { mr: "नांद्रा", en: "Nandra" },
-          { mr: "राजेवाडी", en: "Rajewadi" },
-          { mr: "रोशनगाव", en: "Roshangaon" },
-          { mr: "शेलगाव", en: "Shelgaon" },
-          { mr: "सोमठाणा", en: "Somthana" },
-          { mr: "वाडी", en: "Wadi" }
+          { mr: "à¤†à¤·à¥à¤Ÿà¥€", en: "Ashti" },
+          { mr: "à¤¬à¤¦à¤¨à¤¾à¤ªà¥‚à¤°", en: "Badnapur" },
+          { mr: "à¤¦à¤¾à¤­à¤¾à¤¡à¥€", en: "Dabhadi" },
+          { mr: "à¤¦à¥‡à¤µà¤—à¤¾à¤µ", en: "Deogaon" },
+          { mr: "à¤¡à¥‹à¤‚à¤—à¤°à¤—à¤¾à¤µ", en: "Dhongargaon" },
+          { mr: "à¤§à¥‹à¤¤à¥à¤°à¥‡", en: "Dhotre" },
+          { mr: "à¤—à¥‡à¤µà¤°à¤¾à¤ˆ à¤¬à¤¾à¤œà¤¾à¤°", en: "Gevrai Bazar" },
+          { mr: "à¤œà¤µà¤¸à¤—à¤¾à¤µ", en: "Jawasgaon" },
+          { mr: "à¤•à¤‚à¤¦à¤¾à¤°à¥€", en: "Kandari" },
+          { mr: "à¤•à¤¾à¤¸à¤¾à¤°à¤µà¤¾à¤¡à¥€", en: "Kasarwadi" },
+          { mr: "à¤–à¤¡à¤—à¤¾à¤µ", en: "Khadgaon" },
+          { mr: "à¤•à¥‹à¤³à¤—à¤µà¥à¤¹à¤¾à¤£", en: "Kolgavhan" },
+          { mr: "à¤•à¥à¤‚à¤­à¤¾à¤°à¤µà¤¾à¤¡à¥€", en: "Kumbharwadi" },
+          { mr: "à¤®à¤¾à¤²à¥‡à¤—à¤¾à¤µ", en: "Malegaon" },
+          { mr: "à¤¨à¤¾à¤—à¤¾à¤ªà¥‚à¤°", en: "Nagapur" },
+          { mr: "à¤¨à¤¾à¤‚à¤¦à¥à¤°à¤¾", en: "Nandra" },
+          { mr: "à¤°à¤¾à¤œà¥‡à¤µà¤¾à¤¡à¥€", en: "Rajewadi" },
+          { mr: "à¤°à¥‹à¤¶à¤¨à¤—à¤¾à¤µ", en: "Roshangaon" },
+          { mr: "à¤¶à¥‡à¤²à¤—à¤¾à¤µ", en: "Shelgaon" },
+          { mr: "à¤¸à¥‹à¤®à¤ à¤¾à¤£à¤¾", en: "Somthana" },
+          { mr: "à¤µà¤¾à¤¡à¥€", en: "Wadi" }
         ]
       },
       Ghansawangi: {
-        mr: "घनसावंगी",
+        mr: "à¤˜à¤¨à¤¸à¤¾à¤µà¤‚à¤—à¥€",
         en: "Ghansawangi",
         villages: [
-          { mr: "अंतरवाली टेंभी", en: "Antarwali Tembhi" },
-          { mr: "बोदेगाव", en: "Bodegaon" },
-          { mr: "डोनसी", en: "Donsi" },
-          { mr: "घनसावंगी", en: "Ghansawangi" },
-          { mr: "गुरुपिंप्री", en: "Gurupimpri" },
-          { mr: "जांब समर्थ", en: "Jamb Samarth" },
-          { mr: "कुंभार पिंपळगाव", en: "Kumbhar Pimpalgaon" },
-          { mr: "मसेगाव", en: "Masegaon" },
-          { mr: "मूर्ती", en: "Murti" },
-          { mr: "पारडगाव", en: "Paradgaon" },
-          { mr: "राहेड", en: "Rahed" },
-          { mr: "रजतगाव", en: "Rajatgaon" },
-          { mr: "रांजणी", en: "Ranjani" },
-          { mr: "राणीमोहा", en: "Ranimoha" },
-          { mr: "तीर्थपुरी", en: "Tirthpuri" },
-          { mr: "उक्कडगाव", en: "Ukkadgaon" },
-          { mr: "वझर", en: "Wazar" }
+          { mr: "à¤…à¤‚à¤¤à¤°à¤µà¤¾à¤²à¥€ à¤Ÿà¥‡à¤‚à¤­à¥€", en: "Antarwali Tembhi" },
+          { mr: "à¤¬à¥‹à¤¦à¥‡à¤—à¤¾à¤µ", en: "Bodegaon" },
+          { mr: "à¤¡à¥‹à¤¨à¤¸à¥€", en: "Donsi" },
+          { mr: "à¤˜à¤¨à¤¸à¤¾à¤µà¤‚à¤—à¥€", en: "Ghansawangi" },
+          { mr: "à¤—à¥à¤°à¥à¤ªà¤¿à¤‚à¤ªà¥à¤°à¥€", en: "Gurupimpri" },
+          { mr: "à¤œà¤¾à¤‚à¤¬ à¤¸à¤®à¤°à¥à¤¥", en: "Jamb Samarth" },
+          { mr: "à¤•à¥à¤‚à¤­à¤¾à¤° à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ", en: "Kumbhar Pimpalgaon" },
+          { mr: "à¤®à¤¸à¥‡à¤—à¤¾à¤µ", en: "Masegaon" },
+          { mr: "à¤®à¥‚à¤°à¥à¤¤à¥€", en: "Murti" },
+          { mr: "à¤ªà¤¾à¤°à¤¡à¤—à¤¾à¤µ", en: "Paradgaon" },
+          { mr: "à¤°à¤¾à¤¹à¥‡à¤¡", en: "Rahed" },
+          { mr: "à¤°à¤œà¤¤à¤—à¤¾à¤µ", en: "Rajatgaon" },
+          { mr: "à¤°à¤¾à¤‚à¤œà¤£à¥€", en: "Ranjani" },
+          { mr: "à¤°à¤¾à¤£à¥€à¤®à¥‹à¤¹à¤¾", en: "Ranimoha" },
+          { mr: "à¤¤à¥€à¤°à¥à¤¥à¤ªà¥à¤°à¥€", en: "Tirthpuri" },
+          { mr: "à¤‰à¤•à¥à¤•à¤¡à¤—à¤¾à¤µ", en: "Ukkadgaon" },
+          { mr: "à¤µà¤à¤°", en: "Wazar" }
         ]
       },
       Jafrabad: {
-        mr: "जाफराबाद",
+        mr: "à¤œà¤¾à¤«à¤°à¤¾à¤¬à¤¾à¤¦",
         en: "Jafrabad",
         villages: [
-          { mr: "अकोला", en: "Akola" },
-          { mr: "भारज", en: "Bharaj" },
-          { mr: "देऊळगाव उगले", en: "Deulgaon Ugle" },
-          { mr: "गारखेडा", en: "Garkheda" },
-          { mr: "जाफराबाद", en: "Jafrabad" },
-          { mr: "जानेफळ", en: "Janephal" },
-          { mr: "कल्याणी", en: "Kalyani" },
-          { mr: "कोळसी", en: "Kolsi" },
-          { mr: "माहोरा", en: "Mahora" },
-          { mr: "मित्रोली", en: "Mitroli" },
-          { mr: "नांदखेडा", en: "Nandkheda" },
-          { mr: "पासोडी", en: "Pasodi" },
-          { mr: "पिंपळगाव", en: "Pimpalgaon" },
-          { mr: "सावंगी", en: "Sawangi" },
-          { mr: "टेंभुर्णी", en: "Tembhurni" },
-          { mr: "वरूड", en: "Varud" },
-          { mr: "वरखेड", en: "Warkhed" }
+          { mr: "à¤…à¤•à¥‹à¤²à¤¾", en: "Akola" },
+          { mr: "à¤­à¤¾à¤°à¤œ", en: "Bharaj" },
+          { mr: "à¤¦à¥‡à¤Šà¤³à¤—à¤¾à¤µ à¤‰à¤—à¤²à¥‡", en: "Deulgaon Ugle" },
+          { mr: "à¤—à¤¾à¤°à¤–à¥‡à¤¡à¤¾", en: "Garkheda" },
+          { mr: "à¤œà¤¾à¤«à¤°à¤¾à¤¬à¤¾à¤¦", en: "Jafrabad" },
+          { mr: "à¤œà¤¾à¤¨à¥‡à¤«à¤³", en: "Janephal" },
+          { mr: "à¤•à¤²à¥à¤¯à¤¾à¤£à¥€", en: "Kalyani" },
+          { mr: "à¤•à¥‹à¤³à¤¸à¥€", en: "Kolsi" },
+          { mr: "à¤®à¤¾à¤¹à¥‹à¤°à¤¾", en: "Mahora" },
+          { mr: "à¤®à¤¿à¤¤à¥à¤°à¥‹à¤²à¥€", en: "Mitroli" },
+          { mr: "à¤¨à¤¾à¤‚à¤¦à¤–à¥‡à¤¡à¤¾", en: "Nandkheda" },
+          { mr: "à¤ªà¤¾à¤¸à¥‹à¤¡à¥€", en: "Pasodi" },
+          { mr: "à¤ªà¤¿à¤‚à¤ªà¤³à¤—à¤¾à¤µ", en: "Pimpalgaon" },
+          { mr: "à¤¸à¤¾à¤µà¤‚à¤—à¥€", en: "Sawangi" },
+          { mr: "à¤Ÿà¥‡à¤‚à¤­à¥à¤°à¥à¤£à¥€", en: "Tembhurni" },
+          { mr: "à¤µà¤°à¥‚à¤¡", en: "Varud" },
+          { mr: "à¤µà¤°à¤–à¥‡à¤¡", en: "Warkhed" }
         ]
       },
       Mantha: {
-        mr: "मंठा",
+        mr: "à¤®à¤‚à¤ à¤¾",
         en: "Mantha",
         villages: [
-          { mr: "चिंचखेड", en: "Chinchkhed" },
-          { mr: "देऊळगाव गडा", en: "Deulgaon Gada" },
-          { mr: "धनगरवाडी", en: "Dhangarwadi" },
-          { mr: "धामणगाव", en: "Dhamangaon" },
-          { mr: "गेवराई", en: "Gevrai" },
-          { mr: "हेळस", en: "Helas" },
-          { mr: "जयपूर", en: "Jaipur" },
-          { mr: "खातेगाव", en: "Khategaon" },
-          { mr: "खोरड", en: "Khorad" },
-          { mr: "मंठा", en: "Mantha" },
-          { mr: "पांगरी", en: "Pangri" },
-          { mr: "पाटोदा", en: "Patoda" },
-          { mr: "पोखरी", en: "Pokhari" },
-          { mr: "सावरगाव", en: "Savargaon" },
-          { mr: "तळणी", en: "Talni" },
-          { mr: "टोकवाडी", en: "Tokwadi" },
-          { mr: "उस्वद", en: "Uswad" },
-          { mr: "वझर सरकाटे", en: "Wazar Sarkate" }
+          { mr: "à¤šà¤¿à¤‚à¤šà¤–à¥‡à¤¡", en: "Chinchkhed" },
+          { mr: "à¤¦à¥‡à¤Šà¤³à¤—à¤¾à¤µ à¤—à¤¡à¤¾", en: "Deulgaon Gada" },
+          { mr: "à¤§à¤¨à¤—à¤°à¤µà¤¾à¤¡à¥€", en: "Dhangarwadi" },
+          { mr: "à¤§à¤¾à¤®à¤£à¤—à¤¾à¤µ", en: "Dhamangaon" },
+          { mr: "à¤—à¥‡à¤µà¤°à¤¾à¤ˆ", en: "Gevrai" },
+          { mr: "à¤¹à¥‡à¤³à¤¸", en: "Helas" },
+          { mr: "à¤œà¤¯à¤ªà¥‚à¤°", en: "Jaipur" },
+          { mr: "à¤–à¤¾à¤¤à¥‡à¤—à¤¾à¤µ", en: "Khategaon" },
+          { mr: "à¤–à¥‹à¤°à¤¡", en: "Khorad" },
+          { mr: "à¤®à¤‚à¤ à¤¾", en: "Mantha" },
+          { mr: "à¤ªà¤¾à¤‚à¤—à¤°à¥€", en: "Pangri" },
+          { mr: "à¤ªà¤¾à¤Ÿà¥‹à¤¦à¤¾", en: "Patoda" },
+          { mr: "à¤ªà¥‹à¤–à¤°à¥€", en: "Pokhari" },
+          { mr: "à¤¸à¤¾à¤µà¤°à¤—à¤¾à¤µ", en: "Savargaon" },
+          { mr: "à¤¤à¤³à¤£à¥€", en: "Talni" },
+          { mr: "à¤Ÿà¥‹à¤•à¤µà¤¾à¤¡à¥€", en: "Tokwadi" },
+          { mr: "à¤‰à¤¸à¥à¤µà¤¦", en: "Uswad" },
+          { mr: "à¤µà¤à¤° à¤¸à¤°à¤•à¤¾à¤Ÿà¥‡", en: "Wazar Sarkate" }
         ]
       },
       Partur: {
-        mr: "परतूर",
+        mr: "à¤ªà¤°à¤¤à¥‚à¤°",
         en: "Partur",
         villages: [
-          { mr: "आष्टी", en: "Ashti" },
-          { mr: "बाभुळगाव", en: "Babhulgaon" },
-          { mr: "ब्राह्मणगाव", en: "Brahmangaon" },
-          { mr: "दैठणा", en: "Daithana" },
-          { mr: "धनगरवाडी", en: "Dhangarwadi" },
-          { mr: "कारंजा", en: "Karanja" },
-          { mr: "खंडवी", en: "Khandvi" },
-          { mr: "किन्होळा", en: "Kinhola" },
-          { mr: "पांगरी", en: "Pangri" },
-          { mr: "परतूर", en: "Partur" },
-          { mr: "राहाटी", en: "Rahati" },
-          { mr: "सातोना", en: "Satona" },
-          { mr: "सिरखेड", en: "Sirkhed" },
-          { mr: "सृष्टी", en: "Shrishti" },
-          { mr: "उस्वद", en: "Uswad" },
-          { mr: "वाटूर", en: "Watur" },
-          { mr: "येडशी", en: "Yedshi" }
+          { mr: "à¤†à¤·à¥à¤Ÿà¥€", en: "Ashti" },
+          { mr: "à¤¬à¤¾à¤­à¥à¤³à¤—à¤¾à¤µ", en: "Babhulgaon" },
+          { mr: "à¤¬à¥à¤°à¤¾à¤¹à¥à¤®à¤£à¤—à¤¾à¤µ", en: "Brahmangaon" },
+          { mr: "à¤¦à¥ˆà¤ à¤£à¤¾", en: "Daithana" },
+          { mr: "à¤§à¤¨à¤—à¤°à¤µà¤¾à¤¡à¥€", en: "Dhangarwadi" },
+          { mr: "à¤•à¤¾à¤°à¤‚à¤œà¤¾", en: "Karanja" },
+          { mr: "à¤–à¤‚à¤¡à¤µà¥€", en: "Khandvi" },
+          { mr: "à¤•à¤¿à¤¨à¥à¤¹à¥‹à¤³à¤¾", en: "Kinhola" },
+          { mr: "à¤ªà¤¾à¤‚à¤—à¤°à¥€", en: "Pangri" },
+          { mr: "à¤ªà¤°à¤¤à¥‚à¤°", en: "Partur" },
+          { mr: "à¤°à¤¾à¤¹à¤¾à¤Ÿà¥€", en: "Rahati" },
+          { mr: "à¤¸à¤¾à¤¤à¥‹à¤¨à¤¾", en: "Satona" },
+          { mr: "à¤¸à¤¿à¤°à¤–à¥‡à¤¡", en: "Sirkhed" },
+          { mr: "à¤¸à¥ƒà¤·à¥à¤Ÿà¥€", en: "Shrishti" },
+          { mr: "à¤‰à¤¸à¥à¤µà¤¦", en: "Uswad" },
+          { mr: "à¤µà¤¾à¤Ÿà¥‚à¤°", en: "Watur" },
+          { mr: "à¤¯à¥‡à¤¡à¤¶à¥€", en: "Yedshi" }
         ]
       }
     };
 
-    const MARATHI_DIGITS = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+    const MARATHI_DIGITS = ["à¥¦", "à¥§", "à¥¨", "à¥©", "à¥ª", "à¥«", "à¥¬", "à¥­", "à¥®", "à¥¯"];
     let currentLang = "mr";
 
     function toMarathiDigits(numStr) {
@@ -1361,9 +1355,9 @@
       }
 
       const contributions = fd.getAll("contribution").map((val) => {
-        if (val === "इतर") {
+        if (val === "à¤‡à¤¤à¤°") {
           const otherText = (fd.get("contributionOther") || "").trim();
-          return otherText ? `इतर: ${otherText}` : val;
+          return otherText ? `à¤‡à¤¤à¤°: ${otherText}` : val;
         }
         return val;
       });
@@ -1434,6 +1428,23 @@
         statusEl.className = "submit-status error";
       } finally {
         submitBtn.disabled = false;
+      }
+    });
+
+    // Initialize DOB calendar max date & auto-calculate age
+    const dobInput = document.getElementById("dob");
+    dobInput.max = new Date().toISOString().split("T")[0];
+    dobInput.addEventListener("change", () => {
+      if (!dobInput.value) return;
+      const birthDate = new Date(dobInput.value);
+      const today = new Date();
+      let age = today.getFullYear() - birthDate.getFullYear();
+      const monthDiff = today.getMonth() - birthDate.getMonth();
+      if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+        age--;
+      }
+      if (age >= 0 && age <= 120) {
+        document.getElementById("age").value = age;
       }
     });
 
