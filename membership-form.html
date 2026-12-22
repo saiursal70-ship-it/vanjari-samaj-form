@@ -88,6 +88,67 @@
       width: 100%;
     }
 
+    .photo-section-wrap {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .passport-photo-box {
+      width: 132px;
+      height: 170px;
+      border: 1.5px dashed var(--primary);
+      border-radius: 6px;
+      background-color: var(--primary-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .passport-photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .passport-photo-placeholder {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1.4;
+    }
+
+    .passport-photo-size {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .photo-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .photo-btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .photo-hint {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+
     .btn {
       font-family: inherit;
       font-size: 14px;
@@ -438,7 +499,8 @@
         font-size: 12.5px;
       }
       .toolbar,
-      .submit-bar {
+      .submit-bar,
+      .photo-actions {
         display: none;
       }
       .form-container {
@@ -781,6 +843,28 @@
       </div>
     </section>
 
+    <!-- ६. पासपोर्ट साईझ फोटो -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="sec6PhotoTitle">६. पासपोर्ट साईझ फोटो</h2>
+      <div class="photo-section-wrap">
+        <div class="passport-photo-box" id="passportPhotoBox">
+          <div id="passportPhotoPlaceholder">
+            <div class="passport-photo-placeholder" data-i18n="photoPlaceholder">पासपोर्ट साईझ फोटो</div>
+            <div class="passport-photo-size">35mm × 45mm</div>
+          </div>
+          <img id="passportPhotoPreview" class="hidden" alt="Passport Size Photo" />
+        </div>
+        <div class="photo-actions">
+          <input type="file" id="passportPhoto" name="passportPhoto" accept="image/*" class="hidden" />
+          <div class="photo-btn-row">
+            <button type="button" class="btn btn-secondary" data-i18n="btnUploadPhoto" onclick="document.getElementById('passportPhoto').click()">फोटो निवडा (Upload Photo)</button>
+            <button type="button" class="btn btn-secondary hidden" id="btnRemovePhoto" data-i18n="btnRemovePhoto" onclick="clearPassportPhoto()">काढून टाका (Remove)</button>
+          </div>
+          <p class="photo-hint" data-i18n="photoHint">अर्जदाराचा अलीकडील पासपोर्ट साईझ फोटो अपलोड करावा.</p>
+        </div>
+      </div>
+    </section>
+
     <div class="submit-bar">
       <button type="submit" class="btn btn-primary" id="btnSubmitForm" data-i18n="btnSubmit">अर्ज सबमिट करा (Submit Form)</button>
       <div id="submitStatus" class="submit-status" aria-live="polite"></div>
@@ -863,6 +947,11 @@
         lblEmgName: "संपर्क व्यक्तीचे नाव :",
         lblEmgRel: "नाते :",
         lblEmgMobile: "मोबाईल :",
+        sec6PhotoTitle: "६. पासपोर्ट साईझ फोटो",
+        photoPlaceholder: "पासपोर्ट साईझ फोटो",
+        btnUploadPhoto: "फोटो निवडा (Upload Photo)",
+        btnRemovePhoto: "काढून टाका (Remove)",
+        photoHint: "अर्जदाराचा अलीकडील पासपोर्ट साईझ फोटो अपलोड करावा.",
         btnSubmit: "अर्ज सबमिट करा (Submit Form)",
         msgSubmitting: "माहिती पाठवली जात आहे...",
         msgSubmitSuccess: "अर्ज यशस्वीरित्या सबमिट झाला आहे! धन्यवाद.",
@@ -941,6 +1030,11 @@
         lblEmgName: "Contact Person Name :",
         lblEmgRel: "Relation :",
         lblEmgMobile: "Mobile :",
+        sec6PhotoTitle: "6. Passport Size Photo",
+        photoPlaceholder: "Passport Size Photo",
+        btnUploadPhoto: "Upload Photo",
+        btnRemovePhoto: "Remove",
+        photoHint: "Please upload a recent passport size photograph of the applicant.",
         btnSubmit: "Submit Form",
         msgSubmitting: "Submitting form...",
         msgSubmitSuccess: "Form submitted successfully! Thank you.",
@@ -1321,9 +1415,60 @@
       const statusEl = document.getElementById("submitStatus");
       statusEl.textContent = "";
       statusEl.className = "submit-status";
+      clearPassportPhoto();
       populateTalukas();
       populateVillages();
     }
+
+    let passportPhotoData = null;
+
+    function clearPassportPhoto() {
+      const photoInput = document.getElementById("passportPhoto");
+      const preview = document.getElementById("passportPhotoPreview");
+      const placeholder = document.getElementById("passportPhotoPlaceholder");
+      const removeBtn = document.getElementById("btnRemovePhoto");
+      photoInput.value = "";
+      preview.src = "";
+      preview.classList.add("hidden");
+      placeholder.classList.remove("hidden");
+      removeBtn.classList.add("hidden");
+      passportPhotoData = null;
+    }
+
+    document.getElementById("passportPhoto").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const dataUrl = ev.target.result;
+        const preview = document.getElementById("passportPhotoPreview");
+        preview.src = dataUrl;
+        preview.classList.remove("hidden");
+        document.getElementById("passportPhotoPlaceholder").classList.add("hidden");
+        document.getElementById("btnRemovePhoto").classList.remove("hidden");
+
+        // Resize/compress to passport size JPEG so Google Apps Script upload is fast
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 300;
+          const maxH = 386;
+          const scale = Math.min(maxW / img.width, maxH / img.height, 1);
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          const compressedUrl = canvas.toDataURL("image/jpeg", 0.8);
+          passportPhotoData = {
+            base64: compressedUrl.split(",")[1],
+            mimeType: "image/jpeg",
+            fileName: file.name.replace(/\.[^.]+$/, "") + ".jpg"
+          };
+        };
+        img.src = dataUrl;
+      };
+      reader.readAsDataURL(file);
+    });
 
     // Paste your deployed Google Apps Script Web App URL here:
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxHNkpOZSdHtTEGhkvdF1e2rnvXvbMpAwsYivAxM9RHVBMtp5hBJ1fys0GHE0RyVJe0/exec";
@@ -1394,7 +1539,10 @@
         contribution: contributions.join(", "),
         emgName: fd.get("emgName") || "",
         emgRelation: fd.get("emgRelation") || "",
-        emgMobile: fd.get("emgMobile") || ""
+        emgMobile: fd.get("emgMobile") || "",
+        passportPhotoBase64: passportPhotoData ? passportPhotoData.base64 : "",
+        passportPhotoMimeType: passportPhotoData ? passportPhotoData.mimeType : "",
+        passportPhotoName: passportPhotoData ? passportPhotoData.fileName : ""
       };
     }
 
@@ -1433,20 +1581,30 @@
 
     // Initialize DOB calendar max date & auto-calculate age
     const dobInput = document.getElementById("dob");
+    const ageInput = document.getElementById("age");
     dobInput.max = new Date().toISOString().split("T")[0];
-    dobInput.addEventListener("change", () => {
-      if (!dobInput.value) return;
-      const birthDate = new Date(dobInput.value);
+
+    function updateAgeFromDob() {
+      if (!dobInput.value) {
+        ageInput.value = "";
+        return;
+      }
+      const parts = dobInput.value.split("-").map(Number);
+      if (parts.length !== 3 || parts[0] < 1900) return;
+      const [birthYear, birthMonth, birthDay] = parts;
       const today = new Date();
-      let age = today.getFullYear() - birthDate.getFullYear();
-      const monthDiff = today.getMonth() - birthDate.getMonth();
-      if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+      let age = today.getFullYear() - birthYear;
+      const monthDiff = (today.getMonth() + 1) - birthMonth;
+      if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDay)) {
         age--;
       }
       if (age >= 0 && age <= 120) {
-        document.getElementById("age").value = age;
+        ageInput.value = age;
       }
-    });
+    }
+
+    dobInput.addEventListener("input", updateAgeFromDob);
+    dobInput.addEventListener("change", updateAgeFromDob);
 
     // Initialize dropdowns on load
     populateTalukas();
